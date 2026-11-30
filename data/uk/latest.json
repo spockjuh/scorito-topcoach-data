@@ -2,7 +2,7 @@
   "competition": "uk",
   "marketId": 314,
   "name": "TopCoach UK (Premier League)",
-  "fetchedAt": "2026-11-30T03:38:05.296342+00:00",
+  "fetchedAt": "2026-11-30T18:31:31.736395+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 314,
@@ -140,14 +140,14 @@
             "IsStarted": true,
             "StartDateTime": "2026-11-23T09:00:00",
             "Name": "12",
-            "DefinitiveCalculationDate": null
+            "DefinitiveCalculationDate": "2026-12-04T10:00:00"
           },
           {
             "Id": 7535,
             "Order": 13,
             "Deadline": "2026-12-01T20:00:00",
             "IsDeadlinePassed": false,
-            "IsStarted": false,
+            "IsStarted": true,
             "StartDateTime": "2026-11-30T09:00:00",
             "Name": "13",
             "DefinitiveCalculationDate": null
@@ -155,7 +155,7 @@
           {
             "Id": 7536,
             "Order": 14,
-            "Deadline": "2026-12-05T15:00:00",
+            "Deadline": "2026-12-05T12:30:00",
             "IsDeadlinePassed": false,
             "IsStarted": false,
             "StartDateTime": "2026-12-05T09:00:00",
@@ -232,7 +232,7 @@
           {
             "Id": 7543,
             "Order": 21,
-            "Deadline": "2027-01-16T15:00:00",
+            "Deadline": "2027-01-16T12:30:00",
             "IsDeadlinePassed": false,
             "IsStarted": false,
             "StartDateTime": "2027-01-08T08:00:00",
@@ -252,7 +252,7 @@
           {
             "Id": 7545,
             "Order": 23,
-            "Deadline": "2027-01-30T15:00:00",
+            "Deadline": "2027-01-30T12:30:00",
             "IsDeadlinePassed": false,
             "IsStarted": false,
             "StartDateTime": "2027-01-25T08:00:00",
@@ -538,14 +538,14 @@
         "IsStarted": true,
         "StartDateTime": "2026-11-23T09:00:00",
         "Name": "12",
-        "DefinitiveCalculationDate": null
+        "DefinitiveCalculationDate": "2026-12-04T10:00:00"
       },
       {
         "Id": 7535,
         "Order": 13,
         "Deadline": "2026-12-01T20:00:00",
         "IsDeadlinePassed": false,
-        "IsStarted": false,
+        "IsStarted": true,
         "StartDateTime": "2026-11-30T09:00:00",
         "Name": "13",
         "DefinitiveCalculationDate": null
@@ -553,7 +553,7 @@
       {
         "Id": 7536,
         "Order": 14,
-        "Deadline": "2026-12-05T15:00:00",
+        "Deadline": "2026-12-05T12:30:00",
         "IsDeadlinePassed": false,
         "IsStarted": false,
         "StartDateTime": "2026-12-05T09:00:00",
@@ -623,7 +623,7 @@
       {
         "Id": 7543,
         "Order": 21,
-        "Deadline": "2027-01-16T15:00:00",
+        "Deadline": "2027-01-16T12:30:00",
         "IsDeadlinePassed": false,
         "IsStarted": false,
         "StartDateTime": "2027-01-08T08:00:00",
@@ -643,7 +643,7 @@
       {
         "Id": 7545,
         "Order": 23,
-        "Deadline": "2027-01-30T15:00:00",
+        "Deadline": "2027-01-30T12:30:00",
         "IsDeadlinePassed": false,
         "IsStarted": false,
         "StartDateTime": "2027-01-25T08:00:00",
