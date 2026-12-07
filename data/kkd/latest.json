@@ -2,7 +2,7 @@
   "competition": "kkd",
   "marketId": 313,
   "name": "TopCoach KKD (Keuken Kampioen Divisie)",
-  "fetchedAt": "2026-12-07T03:44:48.430842+00:00",
+  "fetchedAt": "2026-12-07T18:36:18.190065+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 313,
@@ -207,7 +207,7 @@
             "Order": 19,
             "Deadline": "2026-12-11T19:00:00",
             "IsDeadlinePassed": false,
-            "IsStarted": false,
+            "IsStarted": true,
             "StartDateTime": "2026-12-07T08:00:00",
             "Name": "19",
             "DefinitiveCalculationDate": null
@@ -605,7 +605,7 @@
         "Order": 19,
         "Deadline": "2026-12-11T19:00:00",
         "IsDeadlinePassed": false,
-        "IsStarted": false,
+        "IsStarted": true,
         "StartDateTime": "2026-12-07T08:00:00",
         "Name": "19",
         "DefinitiveCalculationDate": null

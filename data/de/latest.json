@@ -2,7 +2,7 @@
   "competition": "de",
   "marketId": 328,
   "name": "TopCoach DE (Bundesliga) — mogelijk nog niet live",
-  "fetchedAt": "2026-12-07T03:45:37.515229+00:00",
+  "fetchedAt": "2026-12-07T18:37:14.573145+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 328,
@@ -147,7 +147,7 @@
             "Order": 13,
             "Deadline": "2026-12-11T19:30:00",
             "IsDeadlinePassed": false,
-            "IsStarted": false,
+            "IsStarted": true,
             "StartDateTime": "2026-12-07T09:00:00",
             "Name": "13",
             "DefinitiveCalculationDate": null
@@ -505,7 +505,7 @@
         "Order": 13,
         "Deadline": "2026-12-11T19:30:00",
         "IsDeadlinePassed": false,
-        "IsStarted": false,
+        "IsStarted": true,
         "StartDateTime": "2026-12-07T09:00:00",
         "Name": "13",
         "DefinitiveCalculationDate": null

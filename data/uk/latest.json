@@ -2,7 +2,7 @@
   "competition": "uk",
   "marketId": 314,
   "name": "TopCoach UK (Premier League)",
-  "fetchedAt": "2026-12-07T03:45:04.735525+00:00",
+  "fetchedAt": "2026-12-07T18:36:37.069542+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 314,
@@ -167,7 +167,7 @@
             "Order": 15,
             "Deadline": "2026-12-12T15:00:00",
             "IsDeadlinePassed": false,
-            "IsStarted": false,
+            "IsStarted": true,
             "StartDateTime": "2026-12-07T09:00:00",
             "Name": "15",
             "DefinitiveCalculationDate": null
@@ -565,7 +565,7 @@
         "Order": 15,
         "Deadline": "2026-12-12T15:00:00",
         "IsDeadlinePassed": false,
-        "IsStarted": false,
+        "IsStarted": true,
         "StartDateTime": "2026-12-07T09:00:00",
         "Name": "15",
         "DefinitiveCalculationDate": null
