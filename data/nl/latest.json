@@ -2,7 +2,7 @@
   "competition": "nl",
   "marketId": 312,
   "name": "TopCoach NL (Eredivisie)",
-  "fetchedAt": "2026-12-14T09:26:43.021709+00:00",
+  "fetchedAt": "2026-12-15T06:56:08.759395+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 312,
@@ -778,7 +778,7 @@
       473
     ]
   },
-  "playerCount": 564,
+  "playerCount": 565,
   "playerPoints": [
     {
       "marketId": 312,
@@ -6100,6 +6100,15 @@
       "teamId": 816,
       "teamName": "Telstar",
       "dateCreated": "2026-10-22T12:06:33.1448268+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 2,
+      "playerName": "G. Bijl",
+      "price": 1000000,
+      "teamId": 17,
+      "teamName": "Excelsior Rotterdam",
+      "dateCreated": "2026-12-14T17:37:57.4160123+00:00"
     }
   ],
   "standings": null,

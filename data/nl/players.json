@@ -1,8 +1,8 @@
 {
   "competition": "nl",
   "marketId": 312,
-  "fetchedAt": "2026-12-14T09:26:43.021709+00:00",
-  "playerCount": 564,
+  "fetchedAt": "2026-12-15T06:56:08.759395+00:00",
+  "playerCount": 565,
   "players": [
     {
       "teamPlayerId": 875307,
@@ -5643,6 +5643,16 @@
       "teamId": 816,
       "teamName": null,
       "price": 500000
+    },
+    {
+      "teamPlayerId": 1226739,
+      "playerId": 982,
+      "name": null,
+      "nationality": null,
+      "position": 2,
+      "teamId": 17,
+      "teamName": null,
+      "price": 1000000
     }
   ]
 }
