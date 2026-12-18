@@ -2,7 +2,7 @@
   "competition": "kkd",
   "marketId": 313,
   "name": "TopCoach KKD (Keuken Kampioen Divisie)",
-  "fetchedAt": "2026-12-18T01:38:56.722801+00:00",
+  "fetchedAt": "2026-12-18T12:03:48.847536+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 313,
@@ -811,11 +811,11 @@
       "amountOfMidfielders": 6,
       "amountOfForwards": 5,
       "maxPlayersPerTeam": 4,
-      "transferBudget": 50000000,
+      "transferBudget": 42000000,
       "teamSelectionOpensAt": "2026-12-18T19:00:00+00:00",
       "teamSelectionDeadline": "2027-02-05T19:00:00+00:00",
       "goldenSubstituteAmount": 2,
-      "goldenSubstituteBonusPoints": 259,
+      "goldenSubstituteBonusPoints": 250,
       "marketPhaseIds": [
         484,
         483
@@ -848,17 +848,17 @@
     "amountOfMidfielders": 6,
     "amountOfForwards": 5,
     "maxPlayersPerTeam": 4,
-    "transferBudget": 50000000,
+    "transferBudget": 42000000,
     "teamSelectionOpensAt": "2026-12-18T19:00:00+00:00",
     "teamSelectionDeadline": "2027-02-05T19:00:00+00:00",
     "goldenSubstituteAmount": 2,
-    "goldenSubstituteBonusPoints": 259,
+    "goldenSubstituteBonusPoints": 250,
     "marketPhaseIds": [
       484,
       483
     ]
   },
-  "playerCount": 588,
+  "playerCount": 597,
   "playerPoints": [
     {
       "marketId": 313,
@@ -5913,6 +5913,87 @@
       "teamId": 814,
       "teamName": "Jong AZ",
       "dateCreated": "2026-10-22T12:17:54.3208317+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 2,
+      "playerName": "R. Manuhutu",
+      "price": 750000,
+      "teamId": 810,
+      "teamName": "Jong PSV",
+      "dateCreated": "2026-12-18T08:46:59.5592477+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 4,
+      "playerName": "B. Mulders",
+      "price": 750000,
+      "teamId": 810,
+      "teamName": "Jong PSV",
+      "dateCreated": "2026-12-18T08:47:39.4965419+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 2,
+      "playerName": "S. Simons",
+      "price": 500000,
+      "teamId": 814,
+      "teamName": "Jong AZ",
+      "dateCreated": "2026-12-18T08:48:10.8995757+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 2,
+      "playerName": "H. Van Der Mast",
+      "price": 750000,
+      "teamId": 12,
+      "teamName": "Vitesse",
+      "dateCreated": "2026-12-18T08:48:45.4044607+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 4,
+      "playerName": "A. Ouaziz",
+      "price": 500000,
+      "teamId": 814,
+      "teamName": "Jong AZ",
+      "dateCreated": "2026-12-18T08:49:13.4068721+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 4,
+      "playerName": "L. Acheampong",
+      "price": 1000000,
+      "teamId": 811,
+      "teamName": "Jong Ajax",
+      "dateCreated": "2026-12-18T08:49:40.9781312+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 4,
+      "playerName": "K. Goes",
+      "price": 500000,
+      "teamId": 815,
+      "teamName": "Jong FC Utrecht",
+      "dateCreated": "2026-12-18T09:01:08.9169097+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 2,
+      "playerName": "K. Penso",
+      "price": 750000,
+      "teamId": 810,
+      "teamName": "Jong PSV",
+      "dateCreated": "2026-12-18T09:01:31.7286788+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 4,
+      "playerName": "R. Lenz",
+      "price": 500000,
+      "teamId": 23,
+      "teamName": "FC Dordrecht",
+      "dateCreated": "2026-12-18T09:02:04.4342377+00:00"
     }
   ],
   "standings": null,
