@@ -2,7 +2,7 @@
   "competition": "de",
   "marketId": 328,
   "name": "TopCoach DE (Bundesliga) — mogelijk nog niet live",
-  "fetchedAt": "2026-12-18T12:04:46.307213+00:00",
+  "fetchedAt": "2026-12-18T17:49:24.202124+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 328,
@@ -731,8 +731,8 @@
       "amountOfMidfielders": 6,
       "amountOfForwards": 5,
       "maxPlayersPerTeam": 4,
-      "transferBudget": 50000000,
-      "teamSelectionOpensAt": "2026-12-18T18:00:00+00:00",
+      "transferBudget": 45000000,
+      "teamSelectionOpensAt": "2026-12-18T19:30:00+00:00",
       "teamSelectionDeadline": "2027-02-05T19:00:00+00:00",
       "goldenSubstituteAmount": 2,
       "goldenSubstituteBonusPoints": 250,
@@ -768,8 +768,8 @@
     "amountOfMidfielders": 6,
     "amountOfForwards": 5,
     "maxPlayersPerTeam": 4,
-    "transferBudget": 50000000,
-    "teamSelectionOpensAt": "2026-12-18T18:00:00+00:00",
+    "transferBudget": 45000000,
+    "teamSelectionOpensAt": "2026-12-18T19:30:00+00:00",
     "teamSelectionDeadline": "2027-02-05T19:00:00+00:00",
     "goldenSubstituteAmount": 2,
     "goldenSubstituteBonusPoints": 250,
@@ -778,7 +778,7 @@
       491
     ]
   },
-  "playerCount": 582,
+  "playerCount": 589,
   "playerPoints": [
     {
       "marketId": 328,
@@ -4882,6 +4882,78 @@
       "teamId": 556,
       "teamName": "RB Leipzig",
       "dateCreated": "2026-09-04T12:00:20.0246194+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 2,
+      "playerName": "M. Vuškovic",
+      "price": 1000000,
+      "teamId": 573,
+      "teamName": "Hamburger SV",
+      "dateCreated": "2026-12-18T14:17:29.9750527+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 4,
+      "playerName": "E. Santos",
+      "price": 1500000,
+      "teamId": 86,
+      "teamName": "Borussia Dortmund",
+      "dateCreated": "2026-12-18T14:20:40.5531612+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 8,
+      "playerName": "M. Albert",
+      "price": 1500000,
+      "teamId": 86,
+      "teamName": "Borussia Dortmund",
+      "dateCreated": "2026-12-18T14:21:06.9386691+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 2,
+      "playerName": "T. Schnitzer",
+      "price": 750000,
+      "teamId": 392,
+      "teamName": "FC Augsburg",
+      "dateCreated": "2026-12-18T14:22:24.2712013+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 4,
+      "playerName": "Y. Spalt",
+      "price": 1750000,
+      "teamId": 663,
+      "teamName": "VfB Stuttgart",
+      "dateCreated": "2026-12-18T14:26:13.5699729+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 2,
+      "playerName": "R. Nakuzola",
+      "price": 750000,
+      "teamId": 567,
+      "teamName": "1. FSV Mainz 05",
+      "dateCreated": "2026-12-18T14:26:54.9595646+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 4,
+      "playerName": "N. Ilicevic",
+      "price": 1250000,
+      "teamId": 565,
+      "teamName": "Eintracht Frankfurt",
+      "dateCreated": "2026-12-18T14:27:56.6131424+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 8,
+      "playerName": "N. Codjo-Evora",
+      "price": 2500000,
+      "teamId": 165,
+      "teamName": "Bayern München",
+      "dateCreated": "2026-12-18T14:28:38.8545369+00:00"
     }
   ],
   "standings": null,
