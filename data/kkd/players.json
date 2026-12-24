@@ -1,8 +1,8 @@
 {
   "competition": "kkd",
   "marketId": 313,
-  "fetchedAt": "2026-12-24T13:20:19.156004+00:00",
-  "playerCount": 597,
+  "fetchedAt": "2026-12-24T19:37:45.773287+00:00",
+  "playerCount": 598,
   "players": [
     {
       "teamPlayerId": 789547,
@@ -5973,6 +5973,16 @@
       "teamId": 23,
       "teamName": null,
       "price": 500000
+    },
+    {
+      "teamPlayerId": 1226923,
+      "playerId": 38446,
+      "name": null,
+      "nationality": null,
+      "position": 2,
+      "teamId": 815,
+      "teamName": null,
+      "price": 750000
     }
   ]
 }
