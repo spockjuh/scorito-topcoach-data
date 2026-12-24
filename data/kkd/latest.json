@@ -2,7 +2,7 @@
   "competition": "kkd",
   "marketId": 313,
   "name": "TopCoach KKD (Keuken Kampioen Divisie)",
-  "fetchedAt": "2026-12-23T23:58:01.199351+00:00",
+  "fetchedAt": "2026-12-24T13:20:19.156004+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 313,
@@ -4113,6 +4113,15 @@
       "teamId": 809,
       "teamName": "TOP Oss",
       "dateCreated": "2026-12-22T07:57:50.0841379+00:00"
+    },
+    {
+      "mutationType": 2,
+      "playerPosition": 1,
+      "playerName": "H. Wentges",
+      "price": 1250000,
+      "teamId": 817,
+      "teamName": "MVV Maastricht",
+      "dateCreated": "2026-12-24T12:52:53.413059+00:00"
     }
   ],
   "standings": null,
