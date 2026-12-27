@@ -2,7 +2,7 @@
   "competition": "uk",
   "marketId": 314,
   "name": "TopCoach UK (Premier League)",
-  "fetchedAt": "2026-12-26T21:28:48.668042+00:00",
+  "fetchedAt": "2026-12-27T01:00:21.304844+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 314,
@@ -3622,6 +3622,12 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 863061,
+      "playerId": 29307,
+      "points": 856
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 877352,
       "playerId": 32633,
       "points": 860
@@ -3654,12 +3660,6 @@
       "marketId": 314,
       "teamPlayerId": 1215257,
       "playerId": 47694,
-      "points": 880
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 863061,
-      "playerId": 29307,
       "points": 880
     },
     {
