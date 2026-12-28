@@ -2,7 +2,7 @@
   "competition": "nl",
   "marketId": 312,
   "name": "TopCoach NL (Eredivisie)",
-  "fetchedAt": "2026-12-28T02:41:03.606037+00:00",
+  "fetchedAt": "2026-12-28T15:42:11.976285+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 312,
@@ -778,7 +778,7 @@
       473
     ]
   },
-  "playerCount": 565,
+  "playerCount": 566,
   "playerPoints": [
     {
       "marketId": 312,
@@ -3817,6 +3817,15 @@
       "teamId": 3,
       "teamName": "FC Groningen",
       "dateCreated": "2026-12-21T13:04:53.4063515+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 8,
+      "playerName": "B. Kovács",
+      "price": 3000000,
+      "teamId": 13,
+      "teamName": "AZ",
+      "dateCreated": "2026-12-28T08:50:47.1358666+00:00"
     }
   ],
   "standings": null,

@@ -2,13 +2,13 @@
   "competition": "be",
   "marketId": 315,
   "name": "TopCoach BE (Pro League)",
-  "fetchedAt": "2026-12-28T02:41:53.585806+00:00",
+  "fetchedAt": "2026-12-28T15:43:10.172360+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 315,
     "PreviousMarketId": 293,
-    "Deadline": "2026-09-11T18:45:00",
-    "IsDeadlinePassed": true,
+    "Deadline": "2027-02-05T19:45:00",
+    "IsDeadlinePassed": false,
     "MarketPhases": [
       {
         "Id": 475,
@@ -180,7 +180,7 @@
             "IsStarted": true,
             "StartDateTime": "2026-12-21T09:00:00",
             "Name": "16",
-            "DefinitiveCalculationDate": null
+            "DefinitiveCalculationDate": "2027-01-01T10:00:00"
           }
         ]
       },
@@ -194,7 +194,7 @@
             "Order": 17,
             "Deadline": "2027-01-15T19:45:00",
             "IsDeadlinePassed": false,
-            "IsStarted": false,
+            "IsStarted": true,
             "StartDateTime": "2026-12-28T09:00:00",
             "Name": "17",
             "DefinitiveCalculationDate": null
@@ -538,14 +538,14 @@
         "IsStarted": true,
         "StartDateTime": "2026-12-21T09:00:00",
         "Name": "16",
-        "DefinitiveCalculationDate": null
+        "DefinitiveCalculationDate": "2027-01-01T10:00:00"
       },
       {
         "Id": 7390,
         "Order": 17,
         "Deadline": "2027-01-15T19:45:00",
         "IsDeadlinePassed": false,
-        "IsStarted": false,
+        "IsStarted": true,
         "StartDateTime": "2026-12-28T09:00:00",
         "Name": "17",
         "DefinitiveCalculationDate": null

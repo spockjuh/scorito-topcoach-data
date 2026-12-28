@@ -2,7 +2,7 @@
   "competition": "kkd",
   "marketId": 313,
   "name": "TopCoach KKD (Keuken Kampioen Divisie)",
-  "fetchedAt": "2026-12-28T02:41:20.150357+00:00",
+  "fetchedAt": "2026-12-28T15:42:31.490769+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 313,
@@ -244,7 +244,7 @@
             "Order": 22,
             "Deadline": "2027-01-15T19:00:00",
             "IsDeadlinePassed": false,
-            "IsStarted": false,
+            "IsStarted": true,
             "StartDateTime": "2026-12-28T08:00:00",
             "Name": "22",
             "DefinitiveCalculationDate": null
@@ -635,7 +635,7 @@
         "Order": 22,
         "Deadline": "2027-01-15T19:00:00",
         "IsDeadlinePassed": false,
-        "IsStarted": false,
+        "IsStarted": true,
         "StartDateTime": "2026-12-28T08:00:00",
         "Name": "22",
         "DefinitiveCalculationDate": null
@@ -4122,6 +4122,15 @@
       "teamId": 817,
       "teamName": "MVV Maastricht",
       "dateCreated": "2026-12-24T12:52:53.413059+00:00"
+    },
+    {
+      "mutationType": 2,
+      "playerPosition": 8,
+      "playerName": "B. Kovács",
+      "price": 1500000,
+      "teamId": 814,
+      "teamName": "Jong AZ",
+      "dateCreated": "2026-12-28T08:44:09.0476921+00:00"
     }
   ],
   "standings": null,
