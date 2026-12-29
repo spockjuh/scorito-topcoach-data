@@ -2,13 +2,13 @@
   "competition": "uk",
   "marketId": 314,
   "name": "TopCoach UK (Premier League)",
-  "fetchedAt": "2026-12-29T14:38:32.567374+00:00",
+  "fetchedAt": "2026-12-29T21:45:18.767826+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 314,
     "PreviousMarketId": 295,
-    "Deadline": "2026-09-18T19:00:00",
-    "IsDeadlinePassed": true,
+    "Deadline": "2027-02-05T20:00:00",
+    "IsDeadlinePassed": false,
     "MarketPhases": [
       {
         "Id": 485,
@@ -196,7 +196,7 @@
             "Id": 7540,
             "Order": 18,
             "Deadline": "2026-12-29T19:30:00",
-            "IsDeadlinePassed": false,
+            "IsDeadlinePassed": true,
             "IsStarted": true,
             "StartDateTime": "2026-12-28T09:00:00",
             "Name": "18",
@@ -594,7 +594,7 @@
         "Id": 7540,
         "Order": 18,
         "Deadline": "2026-12-29T19:30:00",
-        "IsDeadlinePassed": false,
+        "IsDeadlinePassed": true,
         "IsStarted": true,
         "StartDateTime": "2026-12-28T09:00:00",
         "Name": "18",
@@ -811,7 +811,7 @@
       "amountOfMidfielders": 6,
       "amountOfForwards": 5,
       "maxPlayersPerTeam": 4,
-      "transferBudget": 40000000,
+      "transferBudget": 45000000,
       "teamSelectionOpensAt": "2026-12-29T19:30:00+00:00",
       "teamSelectionDeadline": "2027-02-05T20:00:00+00:00",
       "goldenSubstituteAmount": 2,
@@ -862,12 +862,6 @@
   "playerPoints": [
     {
       "marketId": 314,
-      "teamPlayerId": 856293,
-      "playerId": 44625,
-      "points": -48
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 878206,
       "playerId": 27678,
       "points": -48
@@ -880,6 +874,12 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 1214982,
+      "playerId": 51761,
+      "points": -24
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 826151,
       "playerId": 23049,
       "points": -24
@@ -888,12 +888,6 @@
       "marketId": 314,
       "teamPlayerId": 1210905,
       "playerId": 7429,
-      "points": -24
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1214982,
-      "playerId": 51761,
       "points": -24
     },
     {
@@ -916,14 +910,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 872549,
-      "playerId": 444,
+      "teamPlayerId": 941401,
+      "playerId": 59949,
       "points": -12
     },
     {
       "marketId": 314,
-      "teamPlayerId": 941051,
-      "playerId": 33473,
+      "teamPlayerId": 941625,
+      "playerId": 2412,
       "points": -12
     },
     {
@@ -934,332 +928,26 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 941051,
+      "playerId": 33473,
+      "points": -12
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 872549,
+      "playerId": 444,
+      "points": -12
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 48523,
       "playerId": 15688,
       "points": -4
     },
     {
       "marketId": 314,
-      "teamPlayerId": 863417,
-      "playerId": 55464,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1203470,
-      "playerId": 53741,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 904028,
-      "playerId": 58977,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1186360,
-      "playerId": 4170,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 940831,
-      "playerId": 59893,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 871266,
-      "playerId": 24955,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 941580,
-      "playerId": 40155,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 863867,
-      "playerId": 22285,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 557348,
-      "playerId": 34680,
-      "points": 0
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1200017,
       "playerId": 38405,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 383116,
-      "playerId": 18933,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220539,
-      "playerId": 24430,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1218011,
-      "playerId": 44790,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 576454,
-      "playerId": 38587,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1069138,
-      "playerId": 54237,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 941401,
-      "playerId": 59949,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1195806,
-      "playerId": 4351,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1196598,
-      "playerId": 29191,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1224890,
-      "playerId": 50166,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220557,
-      "playerId": 52928,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1208234,
-      "playerId": 58418,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1187389,
-      "playerId": 43879,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1199359,
-      "playerId": 4097,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 664315,
-      "playerId": 20674,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 901117,
-      "playerId": 33920,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 872015,
-      "playerId": 9895,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1195840,
-      "playerId": 46223,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 988642,
-      "playerId": 50817,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 986927,
-      "playerId": 55203,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1217958,
-      "playerId": 48156,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 940830,
-      "playerId": 21683,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220491,
-      "playerId": 53003,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 875174,
-      "playerId": 24066,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 862860,
-      "playerId": 34109,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 923302,
-      "playerId": 47337,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 940857,
-      "playerId": 18891,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 901745,
-      "playerId": 21705,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 875204,
-      "playerId": 48289,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 962360,
-      "playerId": 43615,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220562,
-      "playerId": 41417,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 835435,
-      "playerId": 14179,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 940829,
-      "playerId": 50487,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1211109,
-      "playerId": 51292,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 393148,
-      "playerId": 23467,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1208092,
-      "playerId": 54749,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 355055,
-      "playerId": 34746,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 941309,
-      "playerId": 45152,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1203491,
-      "playerId": 14816,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1219932,
-      "playerId": 61914,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1025250,
-      "playerId": 15853,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1225002,
-      "playerId": 58971,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 823751,
-      "playerId": 23640,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 941237,
-      "playerId": 37507,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 872564,
-      "playerId": 23996,
       "points": 0
     },
     {
@@ -1270,86 +958,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 870587,
-      "playerId": 36175,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 363235,
-      "playerId": 9148,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1215267,
-      "playerId": 48966,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 713398,
-      "playerId": 36967,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 878406,
-      "playerId": 53234,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 825641,
-      "playerId": 20657,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1027869,
-      "playerId": 34276,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1211323,
-      "playerId": 13198,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 534247,
-      "playerId": 12303,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1204982,
-      "playerId": 20363,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1194231,
-      "playerId": 34100,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 940893,
-      "playerId": 59897,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 941625,
-      "playerId": 2412,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 894388,
-      "playerId": 45048,
+      "teamPlayerId": 962360,
+      "playerId": 43615,
       "points": 0
     },
     {
@@ -1366,134 +976,68 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1218188,
-      "playerId": 47899,
+      "teamPlayerId": 393148,
+      "playerId": 23467,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 986925,
-      "playerId": 54043,
+      "teamPlayerId": 940893,
+      "playerId": 59897,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 968228,
-      "playerId": 42892,
+      "teamPlayerId": 875204,
+      "playerId": 48289,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 869879,
-      "playerId": 13063,
+      "teamPlayerId": 941309,
+      "playerId": 45152,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 924589,
-      "playerId": 59579,
+      "teamPlayerId": 1203491,
+      "playerId": 14816,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 673858,
-      "playerId": 47847,
+      "teamPlayerId": 940831,
+      "playerId": 59893,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 941108,
-      "playerId": 49062,
+      "teamPlayerId": 1025250,
+      "playerId": 15853,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220549,
-      "playerId": 53988,
+      "teamPlayerId": 1220539,
+      "playerId": 24430,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 611155,
-      "playerId": 19215,
+      "teamPlayerId": 1208092,
+      "playerId": 54749,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 62725,
-      "playerId": 23261,
+      "teamPlayerId": 557348,
+      "playerId": 34680,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 880164,
-      "playerId": 54559,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220106,
-      "playerId": 12677,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220113,
-      "playerId": 54525,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 879322,
-      "playerId": 29364,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1196840,
-      "playerId": 9243,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 878203,
-      "playerId": 39827,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 870588,
-      "playerId": 38376,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 968387,
-      "playerId": 57421,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 897476,
-      "playerId": 9508,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1210648,
-      "playerId": 30284,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 360634,
-      "playerId": 9211,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1195943,
-      "playerId": 50306,
+      "teamPlayerId": 823751,
+      "playerId": 23640,
       "points": 0
     },
     {
@@ -1504,8 +1048,458 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 1196598,
+      "playerId": 29191,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 355055,
+      "playerId": 34746,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 383116,
+      "playerId": 18933,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1210648,
+      "playerId": 30284,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1187389,
+      "playerId": 43879,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 894388,
+      "playerId": 45048,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 872564,
+      "playerId": 23996,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1217958,
+      "playerId": 48156,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 879322,
+      "playerId": 29364,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 904028,
+      "playerId": 58977,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220113,
+      "playerId": 54525,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220549,
+      "playerId": 53988,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1225002,
+      "playerId": 58971,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1219932,
+      "playerId": 61914,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 986927,
+      "playerId": 55203,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 940829,
+      "playerId": 50487,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1218011,
+      "playerId": 44790,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 835435,
+      "playerId": 14179,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 941108,
+      "playerId": 49062,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1203470,
+      "playerId": 53741,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 988642,
+      "playerId": 50817,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220562,
+      "playerId": 41417,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1224890,
+      "playerId": 50166,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 863867,
+      "playerId": 22285,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1195840,
+      "playerId": 46223,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 901745,
+      "playerId": 21705,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1196840,
+      "playerId": 9243,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 871266,
+      "playerId": 24955,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1186360,
+      "playerId": 4170,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 360634,
+      "playerId": 9211,
+      "points": 0
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 1215176,
       "playerId": 61740,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 941237,
+      "playerId": 37507,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 897476,
+      "playerId": 9508,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 941580,
+      "playerId": 40155,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 875174,
+      "playerId": 24066,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 941365,
+      "playerId": 12822,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 872015,
+      "playerId": 9895,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 880164,
+      "playerId": 54559,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220491,
+      "playerId": 53003,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1027869,
+      "playerId": 34276,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 986925,
+      "playerId": 54043,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 901117,
+      "playerId": 33920,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 940830,
+      "playerId": 21683,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 870588,
+      "playerId": 38376,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 940857,
+      "playerId": 18891,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 878203,
+      "playerId": 39827,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 673858,
+      "playerId": 47847,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 664315,
+      "playerId": 20674,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 611155,
+      "playerId": 19215,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 363235,
+      "playerId": 9148,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 825641,
+      "playerId": 20657,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1215267,
+      "playerId": 48966,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 878406,
+      "playerId": 53234,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 968387,
+      "playerId": 57421,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1208234,
+      "playerId": 58418,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1218188,
+      "playerId": 47899,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1199359,
+      "playerId": 4097,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 62725,
+      "playerId": 23261,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 968228,
+      "playerId": 42892,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 576454,
+      "playerId": 38587,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 924589,
+      "playerId": 59579,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220557,
+      "playerId": 52928,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1211109,
+      "playerId": 51292,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 713398,
+      "playerId": 36967,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1195943,
+      "playerId": 50306,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 534247,
+      "playerId": 12303,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220106,
+      "playerId": 12677,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 862860,
+      "playerId": 34109,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1195806,
+      "playerId": 4351,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 923302,
+      "playerId": 47337,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1069138,
+      "playerId": 54237,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 869879,
+      "playerId": 13063,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 863417,
+      "playerId": 55464,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1194231,
+      "playerId": 34100,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 870587,
+      "playerId": 36175,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1204982,
+      "playerId": 20363,
       "points": 0
     },
     {
@@ -1522,20 +1516,26 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 856293,
+      "playerId": 44625,
+      "points": 10
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 879011,
       "playerId": 57822,
       "points": 10
     },
     {
       "marketId": 314,
-      "teamPlayerId": 814000,
-      "playerId": 43820,
+      "teamPlayerId": 941251,
+      "playerId": 34157,
       "points": 12
     },
     {
       "marketId": 314,
-      "teamPlayerId": 941251,
-      "playerId": 34157,
+      "teamPlayerId": 814000,
+      "playerId": 43820,
       "points": 12
     },
     {
@@ -1570,8 +1570,26 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 898411,
+      "playerId": 9522,
+      "points": 28
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 676205,
       "playerId": 40554,
+      "points": 28
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1211316,
+      "playerId": 31990,
+      "points": 28
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 878532,
+      "playerId": 37651,
       "points": 28
     },
     {
@@ -1588,32 +1606,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 878532,
-      "playerId": 37651,
-      "points": 28
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 818261,
       "playerId": 52299,
       "points": 28
     },
     {
       "marketId": 314,
-      "teamPlayerId": 898411,
-      "playerId": 9522,
-      "points": 28
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1211316,
-      "playerId": 31990,
-      "points": 28
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 825914,
-      "playerId": 13856,
+      "teamPlayerId": 660071,
+      "playerId": 32787,
       "points": 30
     },
     {
@@ -1624,8 +1624,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 660071,
-      "playerId": 32787,
+      "teamPlayerId": 825914,
+      "playerId": 13856,
       "points": 30
     },
     {
@@ -1666,14 +1666,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1208893,
-      "playerId": 50437,
+      "teamPlayerId": 1215262,
+      "playerId": 32655,
       "points": 48
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1215262,
-      "playerId": 32655,
+      "teamPlayerId": 1208893,
+      "playerId": 50437,
       "points": 48
     },
     {
@@ -1708,6 +1708,12 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 1220537,
+      "playerId": 4014,
+      "points": 66
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 63499,
       "playerId": 1579,
       "points": 66
@@ -1716,12 +1722,6 @@
       "marketId": 314,
       "teamPlayerId": 608000,
       "playerId": 40005,
-      "points": 66
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220537,
-      "playerId": 4014,
       "points": 66
     },
     {
@@ -1738,14 +1738,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 677254,
-      "playerId": 32669,
+      "teamPlayerId": 558320,
+      "playerId": 26871,
       "points": 82
     },
     {
       "marketId": 314,
-      "teamPlayerId": 558320,
-      "playerId": 26871,
+      "teamPlayerId": 677254,
+      "playerId": 32669,
       "points": 82
     },
     {
@@ -1786,38 +1786,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1214735,
-      "playerId": 34095,
-      "points": 98
+      "teamPlayerId": 930599,
+      "playerId": 34257,
+      "points": 102
     },
     {
       "marketId": 314,
       "teamPlayerId": 1199224,
       "playerId": 36045,
-      "points": 102
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1187938,
-      "playerId": 34360,
-      "points": 102
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1158519,
-      "playerId": 23642,
-      "points": 102
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220551,
-      "playerId": 29459,
-      "points": 102
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 930599,
-      "playerId": 34257,
       "points": 102
     },
     {
@@ -1828,9 +1804,21 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1211296,
-      "playerId": 32694,
-      "points": 104
+      "teamPlayerId": 1187938,
+      "playerId": 34360,
+      "points": 102
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220551,
+      "playerId": 29459,
+      "points": 102
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1158519,
+      "playerId": 23642,
+      "points": 102
     },
     {
       "marketId": 314,
@@ -1846,6 +1834,18 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 1211323,
+      "playerId": 13198,
+      "points": 106
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 875328,
+      "playerId": 24937,
+      "points": 108
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 656396,
       "playerId": 38263,
       "points": 108
@@ -1854,12 +1854,6 @@
       "marketId": 314,
       "teamPlayerId": 643058,
       "playerId": 1659,
-      "points": 108
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 875328,
-      "playerId": 24937,
       "points": 108
     },
     {
@@ -1888,32 +1882,26 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 661191,
-      "playerId": 4539,
-      "points": 114
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1211505,
       "playerId": 59492,
       "points": 120
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220421,
-      "playerId": 56422,
+      "teamPlayerId": 1214735,
+      "playerId": 34095,
       "points": 126
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 877927,
-      "playerId": 33441,
-      "points": 128
     },
     {
       "marketId": 314,
       "teamPlayerId": 1096018,
       "playerId": 50915,
+      "points": 128
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 877927,
+      "playerId": 33441,
       "points": 128
     },
     {
@@ -1942,20 +1930,26 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 651508,
-      "playerId": 29360,
-      "points": 132
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 823777,
       "playerId": 21679,
       "points": 132
     },
     {
       "marketId": 314,
+      "teamPlayerId": 651508,
+      "playerId": 29360,
+      "points": 132
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 575392,
       "playerId": 25782,
+      "points": 138
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1211296,
+      "playerId": 32694,
       "points": 138
     },
     {
@@ -1978,14 +1972,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 657499,
-      "playerId": 3405,
+      "teamPlayerId": 1220536,
+      "playerId": 38192,
       "points": 150
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220536,
-      "playerId": 38192,
+      "teamPlayerId": 657499,
+      "playerId": 3405,
       "points": 150
     },
     {
@@ -2002,6 +1996,12 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 1220421,
+      "playerId": 56422,
+      "points": 154
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 1225616,
       "playerId": 53687,
       "points": 154
@@ -2014,20 +2014,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1218811,
-      "playerId": 8168,
+      "teamPlayerId": 19422,
+      "playerId": 12298,
       "points": 158
     },
     {
       "marketId": 314,
       "teamPlayerId": 872465,
       "playerId": 20373,
-      "points": 158
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 19422,
-      "playerId": 12298,
       "points": 158
     },
     {
@@ -2044,15 +2038,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 821382,
-      "playerId": 44957,
-      "points": 164
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1218186,
-      "playerId": 44654,
-      "points": 168
+      "teamPlayerId": 1218811,
+      "playerId": 8168,
+      "points": 158
     },
     {
       "marketId": 314,
@@ -2068,8 +2056,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 871298,
-      "playerId": 36914,
+      "teamPlayerId": 864796,
+      "playerId": 10586,
       "points": 172
     },
     {
@@ -2080,8 +2068,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 864796,
-      "playerId": 10586,
+      "teamPlayerId": 871298,
+      "playerId": 36914,
       "points": 172
     },
     {
@@ -2110,8 +2098,20 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 825919,
+      "playerId": 19852,
+      "points": 186
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 880548,
       "playerId": 36946,
+      "points": 186
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1203469,
+      "playerId": 26836,
       "points": 186
     },
     {
@@ -2119,18 +2119,6 @@
       "teamPlayerId": 924924,
       "playerId": 29082,
       "points": 186
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 825919,
-      "playerId": 19852,
-      "points": 186
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 403344,
-      "playerId": 16762,
-      "points": 188
     },
     {
       "marketId": 314,
@@ -2146,20 +2134,26 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1218873,
-      "playerId": 29493,
-      "points": 196
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1195711,
       "playerId": 4453,
       "points": 196
     },
     {
       "marketId": 314,
+      "teamPlayerId": 1218873,
+      "playerId": 29493,
+      "points": 196
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 875565,
       "playerId": 1061,
+      "points": 198
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 821382,
+      "playerId": 44957,
       "points": 198
     },
     {
@@ -2182,8 +2176,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1203469,
-      "playerId": 26836,
+      "teamPlayerId": 1218186,
+      "playerId": 44654,
       "points": 210
     },
     {
@@ -2191,6 +2185,12 @@
       "teamPlayerId": 656355,
       "playerId": 29327,
       "points": 214
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 661191,
+      "playerId": 4539,
+      "points": 216
     },
     {
       "marketId": 314,
@@ -2206,6 +2206,18 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 675269,
+      "playerId": 9101,
+      "points": 222
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 403344,
+      "playerId": 16762,
+      "points": 222
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 656288,
       "playerId": 18535,
       "points": 222
@@ -2214,12 +2226,6 @@
       "marketId": 314,
       "teamPlayerId": 650575,
       "playerId": 34202,
-      "points": 222
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 675269,
-      "playerId": 9101,
       "points": 222
     },
     {
@@ -2236,8 +2242,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 828464,
-      "playerId": 23890,
+      "teamPlayerId": 891514,
+      "playerId": 54617,
       "points": 232
     },
     {
@@ -2248,8 +2254,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 891514,
-      "playerId": 54617,
+      "teamPlayerId": 828464,
+      "playerId": 23890,
       "points": 232
     },
     {
@@ -2272,14 +2278,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 940928,
-      "playerId": 16652,
+      "teamPlayerId": 1220381,
+      "playerId": 53085,
       "points": 240
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220381,
-      "playerId": 53085,
+      "teamPlayerId": 940928,
+      "playerId": 16652,
       "points": 240
     },
     {
@@ -2296,26 +2302,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1218882,
-      "playerId": 34631,
-      "points": 248
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 856279,
-      "playerId": 36919,
-      "points": 250
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 224472,
       "playerId": 12279,
-      "points": 252
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 534303,
-      "playerId": 26274,
       "points": 252
     },
     {
@@ -2326,8 +2314,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 822971,
-      "playerId": 32373,
+      "teamPlayerId": 534303,
+      "playerId": 26274,
       "points": 252
     },
     {
@@ -2338,15 +2326,21 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 1211299,
+      "playerId": 44760,
+      "points": 258
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 946540,
       "playerId": 47983,
       "points": 258
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1211299,
-      "playerId": 44760,
-      "points": 258
+      "teamPlayerId": 941630,
+      "playerId": 16832,
+      "points": 262
     },
     {
       "marketId": 314,
@@ -2362,14 +2356,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1205115,
-      "playerId": 15151,
+      "teamPlayerId": 348576,
+      "playerId": 934,
       "points": 264
     },
     {
       "marketId": 314,
-      "teamPlayerId": 348576,
-      "playerId": 934,
+      "teamPlayerId": 1205115,
+      "playerId": 15151,
       "points": 264
     },
     {
@@ -2410,9 +2404,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1218189,
-      "playerId": 48540,
-      "points": 272
+      "teamPlayerId": 1218882,
+      "playerId": 34631,
+      "points": 276
     },
     {
       "marketId": 314,
@@ -2422,26 +2416,20 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 941630,
-      "playerId": 16832,
-      "points": 282
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1215265,
       "playerId": 14094,
       "points": 284
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220568,
-      "playerId": 26272,
+      "teamPlayerId": 1223594,
+      "playerId": 23767,
       "points": 286
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1223594,
-      "playerId": 23767,
+      "teamPlayerId": 1220568,
+      "playerId": 26272,
       "points": 286
     },
     {
@@ -2458,21 +2446,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 843227,
-      "playerId": 18211,
-      "points": 296
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1218043,
       "playerId": 57962,
       "points": 296
     },
     {
       "marketId": 314,
-      "teamPlayerId": 891702,
-      "playerId": 25701,
-      "points": 300
+      "teamPlayerId": 843227,
+      "playerId": 18211,
+      "points": 296
     },
     {
       "marketId": 314,
@@ -2488,27 +2470,33 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 561789,
-      "playerId": 23807,
-      "points": 306
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1199382,
       "playerId": 21682,
       "points": 306
     },
     {
       "marketId": 314,
-      "teamPlayerId": 861486,
-      "playerId": 45489,
-      "points": 312
+      "teamPlayerId": 561789,
+      "playerId": 23807,
+      "points": 306
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 891702,
+      "playerId": 25701,
+      "points": 310
     },
     {
       "marketId": 314,
       "teamPlayerId": 940401,
       "playerId": 32198,
       "points": 312
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 856279,
+      "playerId": 36919,
+      "points": 316
     },
     {
       "marketId": 314,
@@ -2536,9 +2524,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1197168,
-      "playerId": 15382,
-      "points": 326
+      "teamPlayerId": 1218189,
+      "playerId": 48540,
+      "points": 330
     },
     {
       "marketId": 314,
@@ -2578,14 +2566,20 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1185870,
-      "playerId": 3125,
+      "teamPlayerId": 822971,
+      "playerId": 32373,
       "points": 342
     },
     {
       "marketId": 314,
       "teamPlayerId": 940886,
       "playerId": 26696,
+      "points": 342
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1185870,
+      "playerId": 3125,
       "points": 342
     },
     {
@@ -2626,12 +2620,6 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1204980,
-      "playerId": 42103,
-      "points": 368
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 988858,
       "playerId": 3996,
       "points": 376
@@ -2644,12 +2632,6 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 675992,
-      "playerId": 30254,
-      "points": 378
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1215264,
       "playerId": 32565,
       "points": 378
@@ -2659,12 +2641,6 @@
       "teamPlayerId": 880671,
       "playerId": 42065,
       "points": 380
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 576453,
-      "playerId": 23052,
-      "points": 382
     },
     {
       "marketId": 314,
@@ -2686,9 +2662,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 874412,
-      "playerId": 35057,
-      "points": 388
+      "teamPlayerId": 1197168,
+      "playerId": 15382,
+      "points": 390
     },
     {
       "marketId": 314,
@@ -2704,15 +2680,21 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 901250,
-      "playerId": 50848,
-      "points": 392
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 933732,
       "playerId": 32007,
       "points": 398
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1204980,
+      "playerId": 42103,
+      "points": 402
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 861486,
+      "playerId": 45489,
+      "points": 402
     },
     {
       "marketId": 314,
@@ -2722,14 +2704,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 901210,
-      "playerId": 38962,
+      "teamPlayerId": 872252,
+      "playerId": 33944,
       "points": 408
     },
     {
       "marketId": 314,
-      "teamPlayerId": 872252,
-      "playerId": 33944,
+      "teamPlayerId": 901210,
+      "playerId": 38962,
       "points": 408
     },
     {
@@ -2740,14 +2722,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 8780,
-      "playerId": 1110,
+      "teamPlayerId": 655061,
+      "playerId": 19218,
       "points": 420
     },
     {
       "marketId": 314,
-      "teamPlayerId": 655061,
-      "playerId": 19218,
+      "teamPlayerId": 8780,
+      "playerId": 1110,
       "points": 420
     },
     {
@@ -2764,14 +2746,20 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 664243,
+      "playerId": 37150,
+      "points": 426
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 940776,
       "playerId": 49960,
       "points": 426
     },
     {
       "marketId": 314,
-      "teamPlayerId": 664243,
-      "playerId": 37150,
+      "teamPlayerId": 901250,
+      "playerId": 50848,
       "points": 426
     },
     {
@@ -2794,9 +2782,21 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 675992,
+      "playerId": 30254,
+      "points": 436
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 1214958,
       "playerId": 38172,
       "points": 438
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 576453,
+      "playerId": 23052,
+      "points": 440
     },
     {
       "marketId": 314,
@@ -2830,14 +2830,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 933733,
-      "playerId": 30368,
+      "teamPlayerId": 1214265,
+      "playerId": 29818,
       "points": 450
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220554,
-      "playerId": 39051,
+      "teamPlayerId": 933733,
+      "playerId": 30368,
       "points": 450
     },
     {
@@ -2848,14 +2848,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1214265,
-      "playerId": 29818,
-      "points": 450
+      "teamPlayerId": 875371,
+      "playerId": 20889,
+      "points": 454
     },
     {
       "marketId": 314,
-      "teamPlayerId": 875371,
-      "playerId": 20889,
+      "teamPlayerId": 1220554,
+      "playerId": 39051,
       "points": 454
     },
     {
@@ -2884,20 +2884,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1218812,
-      "playerId": 30064,
-      "points": 466
+      "teamPlayerId": 852403,
+      "playerId": 50076,
+      "points": 468
     },
     {
       "marketId": 314,
       "teamPlayerId": 355321,
       "playerId": 34112,
-      "points": 468
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 852403,
-      "playerId": 50076,
       "points": 468
     },
     {
@@ -2908,14 +2902,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220559,
-      "playerId": 14812,
+      "teamPlayerId": 656215,
+      "playerId": 22755,
       "points": 474
     },
     {
       "marketId": 314,
-      "teamPlayerId": 656215,
-      "playerId": 22755,
+      "teamPlayerId": 1220559,
+      "playerId": 14812,
       "points": 474
     },
     {
@@ -2932,21 +2926,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 292177,
-      "playerId": 30156,
-      "points": 480
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1220383,
       "playerId": 29200,
       "points": 480
     },
     {
       "marketId": 314,
-      "teamPlayerId": 922586,
-      "playerId": 53095,
-      "points": 484
+      "teamPlayerId": 292177,
+      "playerId": 30156,
+      "points": 480
     },
     {
       "marketId": 314,
@@ -2974,12 +2962,6 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 873582,
-      "playerId": 23960,
-      "points": 496
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 656180,
       "playerId": 24451,
       "points": 496
@@ -3004,21 +2986,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 808801,
-      "playerId": 37627,
-      "points": 506
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1220558,
       "playerId": 33442,
       "points": 510
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 873581,
-      "playerId": 29047,
-      "points": 514
     },
     {
       "marketId": 314,
@@ -3028,9 +2998,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 376072,
-      "playerId": 4247,
-      "points": 520
+      "teamPlayerId": 873581,
+      "playerId": 29047,
+      "points": 514
     },
     {
       "marketId": 314,
@@ -3040,15 +3010,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 686313,
-      "playerId": 48302,
-      "points": 522
+      "teamPlayerId": 376072,
+      "playerId": 4247,
+      "points": 520
     },
     {
       "marketId": 314,
-      "teamPlayerId": 613373,
-      "playerId": 19714,
-      "points": 528
+      "teamPlayerId": 686313,
+      "playerId": 48302,
+      "points": 522
     },
     {
       "marketId": 314,
@@ -3064,14 +3034,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220118,
-      "playerId": 57993,
+      "teamPlayerId": 854644,
+      "playerId": 34784,
       "points": 534
     },
     {
       "marketId": 314,
-      "teamPlayerId": 854644,
-      "playerId": 34784,
+      "teamPlayerId": 1220118,
+      "playerId": 57993,
       "points": 534
     },
     {
@@ -3088,6 +3058,24 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 1218812,
+      "playerId": 30064,
+      "points": 540
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 808801,
+      "playerId": 37627,
+      "points": 540
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 922586,
+      "playerId": 53095,
+      "points": 542
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 814001,
       "playerId": 16897,
       "points": 542
@@ -3096,6 +3084,12 @@
       "marketId": 314,
       "teamPlayerId": 930400,
       "playerId": 53864,
+      "points": 546
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 613373,
+      "playerId": 19714,
       "points": 546
     },
     {
@@ -3109,12 +3103,6 @@
       "teamPlayerId": 875422,
       "playerId": 18585,
       "points": 556
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 940061,
-      "playerId": 27385,
-      "points": 558
     },
     {
       "marketId": 314,
@@ -3178,12 +3166,6 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 390806,
-      "playerId": 19208,
-      "points": 582
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 875345,
       "playerId": 50535,
       "points": 588
@@ -3193,6 +3175,12 @@
       "teamPlayerId": 879695,
       "playerId": 32865,
       "points": 590
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 940061,
+      "playerId": 27385,
+      "points": 600
     },
     {
       "marketId": 314,
@@ -3214,33 +3202,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1210344,
-      "playerId": 47362,
-      "points": 612
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 545489,
-      "playerId": 12291,
-      "points": 612
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 33577,
       "playerId": 16836,
       "points": 612
     },
     {
       "marketId": 314,
-      "teamPlayerId": 656294,
-      "playerId": 30362,
+      "teamPlayerId": 1210344,
+      "playerId": 47362,
       "points": 612
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 890654,
-      "playerId": 40599,
-      "points": 614
     },
     {
       "marketId": 314,
@@ -3274,6 +3244,12 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 941400,
+      "playerId": 24004,
+      "points": 636
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 863421,
       "playerId": 55469,
       "points": 642
@@ -3292,15 +3268,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 818479,
-      "playerId": 34152,
+      "teamPlayerId": 873582,
+      "playerId": 23960,
       "points": 646
     },
     {
       "marketId": 314,
-      "teamPlayerId": 941400,
-      "playerId": 24004,
-      "points": 648
+      "teamPlayerId": 818479,
+      "playerId": 34152,
+      "points": 646
     },
     {
       "marketId": 314,
@@ -3310,8 +3286,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 878935,
-      "playerId": 20140,
+      "teamPlayerId": 890654,
+      "playerId": 40599,
       "points": 648
     },
     {
@@ -3322,26 +3298,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 671701,
-      "playerId": 24438,
-      "points": 658
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1203511,
-      "playerId": 15889,
-      "points": 662
+      "teamPlayerId": 1118887,
+      "playerId": 57916,
+      "points": 664
     },
     {
       "marketId": 314,
       "teamPlayerId": 1218810,
       "playerId": 32618,
-      "points": 664
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1118887,
-      "playerId": 57916,
       "points": 664
     },
     {
@@ -3352,15 +3316,21 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 871598,
-      "playerId": 26650,
-      "points": 678
+      "teamPlayerId": 671701,
+      "playerId": 24438,
+      "points": 668
     },
     {
       "marketId": 314,
-      "teamPlayerId": 863419,
-      "playerId": 40467,
-      "points": 680
+      "teamPlayerId": 390806,
+      "playerId": 19208,
+      "points": 672
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 871598,
+      "playerId": 26650,
+      "points": 678
     },
     {
       "marketId": 314,
@@ -3376,15 +3346,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 23700,
-      "playerId": 4531,
-      "points": 688
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 313336,
-      "playerId": 9132,
-      "points": 696
+      "teamPlayerId": 878935,
+      "playerId": 20140,
+      "points": 694
     },
     {
       "marketId": 314,
@@ -3400,15 +3364,27 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 878078,
-      "playerId": 30002,
-      "points": 712
+      "teamPlayerId": 656294,
+      "playerId": 30362,
+      "points": 702
     },
     {
       "marketId": 314,
-      "teamPlayerId": 660484,
-      "playerId": 29224,
-      "points": 714
+      "teamPlayerId": 545489,
+      "playerId": 12291,
+      "points": 702
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 874412,
+      "playerId": 35057,
+      "points": 708
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 878078,
+      "playerId": 30002,
+      "points": 712
     },
     {
       "marketId": 314,
@@ -3418,9 +3394,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220555,
-      "playerId": 53369,
-      "points": 722
+      "teamPlayerId": 643222,
+      "playerId": 21692,
+      "points": 720
     },
     {
       "marketId": 314,
@@ -3436,15 +3412,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1195807,
-      "playerId": 38577,
-      "points": 742
+      "teamPlayerId": 1203511,
+      "playerId": 15889,
+      "points": 732
     },
     {
       "marketId": 314,
-      "teamPlayerId": 643222,
-      "playerId": 21692,
-      "points": 744
+      "teamPlayerId": 1195807,
+      "playerId": 38577,
+      "points": 742
     },
     {
       "marketId": 314,
@@ -3454,21 +3430,33 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 949313,
-      "playerId": 34102,
-      "points": 758
+      "teamPlayerId": 863419,
+      "playerId": 40467,
+      "points": 750
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 930594,
+      "playerId": 15721,
+      "points": 750
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220555,
+      "playerId": 53369,
+      "points": 756
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 660484,
+      "playerId": 29224,
+      "points": 756
     },
     {
       "marketId": 314,
       "teamPlayerId": 1210960,
       "playerId": 29643,
       "points": 760
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 930594,
-      "playerId": 15721,
-      "points": 762
     },
     {
       "marketId": 314,
@@ -3490,27 +3478,27 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 923338,
-      "playerId": 9432,
-      "points": 780
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 875457,
-      "playerId": 44488,
-      "points": 786
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 878424,
       "playerId": 22356,
       "points": 786
     },
     {
       "marketId": 314,
+      "teamPlayerId": 313336,
+      "playerId": 9132,
+      "points": 786
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 923337,
       "playerId": 59562,
-      "points": 786
+      "points": 790
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220523,
+      "playerId": 34096,
+      "points": 790
     },
     {
       "marketId": 314,
@@ -3520,9 +3508,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220523,
-      "playerId": 34096,
-      "points": 790
+      "teamPlayerId": 23700,
+      "playerId": 4531,
+      "points": 794
     },
     {
       "marketId": 314,
@@ -3580,8 +3568,20 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1215256,
-      "playerId": 2432,
+      "teamPlayerId": 949313,
+      "playerId": 34102,
+      "points": 816
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 875457,
+      "playerId": 44488,
+      "points": 820
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 923338,
+      "playerId": 9432,
       "points": 822
     },
     {
@@ -3604,33 +3604,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 863061,
-      "playerId": 29307,
-      "points": 856
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 875369,
       "playerId": 28563,
       "points": 856
     },
     {
       "marketId": 314,
-      "teamPlayerId": 877352,
-      "playerId": 32633,
-      "points": 860
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 648223,
       "playerId": 15884,
       "points": 872
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 863339,
-      "playerId": 52930,
-      "points": 874
     },
     {
       "marketId": 314,
@@ -3643,12 +3625,6 @@
       "teamPlayerId": 1215257,
       "playerId": 47694,
       "points": 880
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 833979,
-      "playerId": 13817,
-      "points": 888
     },
     {
       "marketId": 314,
@@ -3676,6 +3652,12 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 833979,
+      "playerId": 13817,
+      "points": 906
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 870282,
       "playerId": 30166,
       "points": 908
@@ -3688,9 +3670,21 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 893644,
-      "playerId": 25280,
-      "points": 924
+      "teamPlayerId": 863061,
+      "playerId": 29307,
+      "points": 914
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 877352,
+      "playerId": 32633,
+      "points": 918
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 869456,
+      "playerId": 34131,
+      "points": 918
     },
     {
       "marketId": 314,
@@ -3712,9 +3706,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 869456,
-      "playerId": 34131,
-      "points": 954
+      "teamPlayerId": 863339,
+      "playerId": 52930,
+      "points": 948
     },
     {
       "marketId": 314,
@@ -3736,12 +3730,6 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 874720,
-      "playerId": 34121,
-      "points": 978
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 368970,
       "playerId": 16224,
       "points": 1002
@@ -3756,7 +3744,19 @@
       "marketId": 314,
       "teamPlayerId": 1210414,
       "playerId": 47697,
-      "points": 1018
+      "points": 1006
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 893644,
+      "playerId": 25280,
+      "points": 1014
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1215256,
+      "playerId": 2432,
+      "points": 1020
     },
     {
       "marketId": 314,
@@ -3808,9 +3808,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1197555,
-      "playerId": 24322,
-      "points": 1074
+      "teamPlayerId": 874720,
+      "playerId": 34121,
+      "points": 1080
     },
     {
       "marketId": 314,
@@ -3822,13 +3822,7 @@
       "marketId": 314,
       "teamPlayerId": 933813,
       "playerId": 48835,
-      "points": 1084
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1196597,
-      "playerId": 34236,
-      "points": 1086
+      "points": 1088
     },
     {
       "marketId": 314,
@@ -3856,33 +3850,27 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 879315,
-      "playerId": 30207,
-      "points": 1110
+      "teamPlayerId": 1197555,
+      "playerId": 24322,
+      "points": 1116
     },
     {
       "marketId": 314,
       "teamPlayerId": 853195,
       "playerId": 46946,
-      "points": 1110
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1210904,
-      "playerId": 32958,
-      "points": 1126
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 878609,
-      "playerId": 14992,
-      "points": 1174
+      "points": 1152
     },
     {
       "marketId": 314,
       "teamPlayerId": 864624,
       "playerId": 30067,
       "points": 1174
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1196597,
+      "playerId": 34236,
+      "points": 1188
     },
     {
       "marketId": 314,
@@ -3898,15 +3886,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 305417,
-      "playerId": 25934,
-      "points": 1248
+      "teamPlayerId": 1210904,
+      "playerId": 32958,
+      "points": 1244
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1184662,
-      "playerId": 47329,
-      "points": 1254
+      "teamPlayerId": 305417,
+      "playerId": 25934,
+      "points": 1248
     },
     {
       "marketId": 314,
@@ -3916,27 +3904,45 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 878609,
+      "playerId": 14992,
+      "points": 1284
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1184662,
+      "playerId": 47329,
+      "points": 1296
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 1220122,
       "playerId": 37248,
       "points": 1304
     },
     {
       "marketId": 314,
+      "teamPlayerId": 879315,
+      "playerId": 30207,
+      "points": 1308
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 854584,
       "playerId": 42394,
-      "points": 1346
+      "points": 1356
     },
     {
       "marketId": 314,
       "teamPlayerId": 889280,
       "playerId": 12697,
-      "points": 1370
+      "points": 1444
     },
     {
       "marketId": 314,
       "teamPlayerId": 651044,
       "playerId": 28808,
-      "points": 1418
+      "points": 1460
     },
     {
       "marketId": 314,
@@ -3948,2431 +3954,117 @@
       "marketId": 314,
       "teamPlayerId": 871277,
       "playerId": 29766,
-      "points": 1626
+      "points": 1668
     },
     {
       "marketId": 314,
       "teamPlayerId": 533116,
       "playerId": 22464,
-      "points": 1736
+      "points": 1770
     }
   ],
-  "transferFeed": [
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "M. Lacroix",
-      "price": 1750000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-07-31T11:48:50.4435169+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "T. Watson",
-      "price": 750000,
-      "teamId": 630,
-      "teamName": "Brighton and Hove Albion",
-      "dateCreated": "2026-08-04T10:21:19.5741031+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "M. Lacroix",
-      "price": 2500000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-08-05T07:30:20.4364786+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 1,
-      "playerName": "L. Hornicek",
-      "price": 2000000,
-      "teamId": 503,
-      "teamName": "Newcastle United",
-      "dateCreated": "2026-08-05T07:31:12.5461438+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "M. Sangaré",
-      "price": 1500000,
-      "teamId": 882,
-      "teamName": "Brentford",
-      "dateCreated": "2026-08-05T07:32:22.8622869+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "A. Silva",
-      "price": 1500000,
-      "teamId": 494,
-      "teamName": "AFC Bournemouth",
-      "dateCreated": "2026-08-05T07:33:27.9032168+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "T. Fredricson",
-      "price": 1500000,
-      "teamId": 143,
-      "teamName": "Manchester United",
-      "dateCreated": "2026-08-05T07:52:30.5595842+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "H. Cartwright",
-      "price": 500000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-08-05T07:52:30.5750179+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "M. Burstow",
-      "price": 750000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-08-05T07:52:30.5855091+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "A. Abdullahi",
-      "price": 500000,
-      "teamId": 501,
-      "teamName": "Sunderland",
-      "dateCreated": "2026-08-05T08:06:53.467505+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "C. Rushworth",
-      "price": 1750000,
-      "teamId": 630,
-      "teamName": "Brighton and Hove Albion",
-      "dateCreated": "2026-08-05T08:06:53.4730838+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "D. Welbeck",
-      "price": 2500000,
-      "teamId": 630,
-      "teamName": "Brighton and Hove Albion",
-      "dateCreated": "2026-08-05T08:06:53.479402+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "J. Henderson",
-      "price": 1000000,
-      "teamId": 882,
-      "teamName": "Brentford",
-      "dateCreated": "2026-08-05T08:06:53.4853081+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "J. Henderson",
-      "price": 1750000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-08-05T08:10:56.6835329+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "D. Welbeck",
-      "price": 1500000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-08-05T08:10:58.6839739+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "V. Barco",
-      "price": 2000000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-08-05T08:11:00.0390594+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 1,
-      "playerName": "C. Rushworth",
-      "price": 1000000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-08-05T08:11:53.8823446+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "G. Garcia",
-      "price": 1500000,
-      "teamId": 689,
-      "teamName": "Fulham",
-      "dateCreated": "2026-08-05T08:12:38.7054961+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "C. Palacios",
-      "price": 1000000,
-      "teamId": 689,
-      "teamName": "Fulham",
-      "dateCreated": "2026-08-05T08:13:51.1688955+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 1,
-      "playerName": "M. Dúbravka",
-      "price": 1500000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-08-05T08:18:54.8185016+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 1,
-      "playerName": "K. Tzolakis",
-      "price": 1000000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-08-05T11:40:44.9881596+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "Florentino",
-      "price": 750000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-08-05T11:40:45.9076931+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "J. Whitworth",
-      "price": 1250000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-08-05T13:14:12.906014+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "M. Fernandez",
-      "price": 500000,
-      "teamId": 864,
-      "teamName": "Leeds United",
-      "dateCreated": "2026-08-05T13:14:50.9139271+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 1,
-      "playerName": "A. Harris",
-      "price": 1250000,
-      "teamId": 503,
-      "teamName": "Newcastle United",
-      "dateCreated": "2026-08-05T13:15:10.5309963+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "L. Shahar",
-      "price": 750000,
-      "teamId": 503,
-      "teamName": "Newcastle United",
-      "dateCreated": "2026-08-05T13:24:39.3161008+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "S. Lacey",
-      "price": 1250000,
-      "teamId": 143,
-      "teamName": "Manchester United",
-      "dateCreated": "2026-08-05T13:24:56.1377026+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "A. Bayindir",
-      "price": 2000000,
-      "teamId": 143,
-      "teamName": "Manchester United",
-      "dateCreated": "2026-08-07T12:08:49.6258384+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "J. Trafford",
-      "price": 3000000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-08-07T12:08:49.6361977+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "C. Nørgaard",
-      "price": 2500000,
-      "teamId": 312,
-      "teamName": "Arsenal",
-      "dateCreated": "2026-08-07T12:08:49.6461711+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "W. Burns",
-      "price": 500000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-08-07T12:08:49.6560733+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "C. Nørgaard",
-      "price": 1750000,
-      "teamId": 497,
-      "teamName": "Everton",
-      "dateCreated": "2026-08-07T12:27:05.42814+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "J. Sánchez",
-      "price": 1250000,
-      "teamId": 494,
-      "teamName": "AFC Bournemouth",
-      "dateCreated": "2026-08-07T12:27:08.6679146+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 1,
-      "playerName": "J. Trafford",
-      "price": 1250000,
-      "teamId": 864,
-      "teamName": "Leeds United",
-      "dateCreated": "2026-08-07T12:27:12.2987951+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "R. Vítek",
-      "price": 1500000,
-      "teamId": 143,
-      "teamName": "Manchester United",
-      "dateCreated": "2026-08-10T14:27:08.3460671+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "T. Chalobah",
-      "price": 2000000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-08-10T14:27:08.3537765+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "L. Digne",
-      "price": 2500000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-08-10T14:27:08.3599127+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "T. Lo-Tutala",
-      "price": 500000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-08-10T14:27:08.3653894+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "F. Buonanotte",
-      "price": 1500000,
-      "teamId": 630,
-      "teamName": "Brighton and Hove Albion",
-      "dateCreated": "2026-08-10T14:27:08.3732367+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "S. Lukic",
-      "price": 1000000,
-      "teamId": 689,
-      "teamName": "Fulham",
-      "dateCreated": "2026-08-10T14:27:08.3776539+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "J. Markelo",
-      "price": 500000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-08-10T14:27:08.3839108+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "B. Guimarães",
-      "price": 3000000,
-      "teamId": 503,
-      "teamName": "Newcastle United",
-      "dateCreated": "2026-08-10T14:27:08.3920451+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "B. Fredrick",
-      "price": 500000,
-      "teamId": 882,
-      "teamName": "Brentford",
-      "dateCreated": "2026-08-10T17:27:10.0549845+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "J. Meghoma",
-      "price": 1000000,
-      "teamId": 882,
-      "teamName": "Brentford",
-      "dateCreated": "2026-08-11T06:57:38.9943332+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "C. Wilson",
-      "price": 1750000,
-      "teamId": 882,
-      "teamName": "Brentford",
-      "dateCreated": "2026-08-11T08:27:39.9799082+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "F. Jorgensen",
-      "price": 2000000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-08-11T08:57:36.7310513+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "F. Masuaku",
-      "price": 750000,
-      "teamId": 501,
-      "teamName": "Sunderland",
-      "dateCreated": "2026-08-11T08:57:36.7381736+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "M. Solomon",
-      "price": 1500000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-08-11T09:05:20.6700735+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "A. Kamara",
-      "price": 500000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-08-11T09:05:20.677919+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "B. Guimarães",
-      "price": 4000000,
-      "teamId": 312,
-      "teamName": "Arsenal",
-      "dateCreated": "2026-08-11T09:36:46.8385967+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "C. Wilson",
-      "price": 1750000,
-      "teamId": 882,
-      "teamName": "Brentford",
-      "dateCreated": "2026-08-11T09:37:58.0585949+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "B. Fredrick",
-      "price": 500000,
-      "teamId": 882,
-      "teamName": "Brentford",
-      "dateCreated": "2026-08-11T09:38:23.9183934+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "C. Yirenkyi",
-      "price": 750000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-08-11T09:39:32.7425692+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "T. Tomiyasu",
-      "price": 1250000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-08-11T09:40:20.9491857+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "J. Hjertø-Dahl",
-      "price": 1000000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-08-11T09:41:27.1313558+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "E. Stroud",
-      "price": 750000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-08-11T09:41:58.7651652+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "S. Lukic",
-      "price": 750000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-08-11T09:43:38.9320832+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "R. Araújo",
-      "price": 3000000,
-      "teamId": 289,
-      "teamName": "Liverpool",
-      "dateCreated": "2026-08-11T09:45:57.6081862+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "D. McNeil",
-      "price": 750000,
-      "teamId": 497,
-      "teamName": "Everton",
-      "dateCreated": "2026-08-12T06:37:28.819216+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "B. Johnson",
-      "price": 1250000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-08-12T06:37:28.8251715+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "A. Murphy",
-      "price": 1000000,
-      "teamId": 503,
-      "teamName": "Newcastle United",
-      "dateCreated": "2026-08-12T06:37:28.8313658+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "J. Eyestone",
-      "price": 1000000,
-      "teamId": 882,
-      "teamName": "Brentford",
-      "dateCreated": "2026-08-12T06:37:28.8371694+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "E. Guessand",
-      "price": 1500000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-08-12T10:22:27.8608878+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "E. Guessand",
-      "price": 1500000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-08-12T13:10:42.0201273+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "D. McNeil",
-      "price": 1500000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-08-12T13:11:35.1596381+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "B. Johnson",
-      "price": 1500000,
-      "teamId": 497,
-      "teamName": "Everton",
-      "dateCreated": "2026-08-12T13:12:43.6773815+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "S. Charles",
-      "price": 1000000,
-      "teamId": 689,
-      "teamName": "Fulham",
-      "dateCreated": "2026-08-12T13:13:50.9688949+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "P. Chavarría",
-      "price": 2000000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-08-12T13:15:42.2329773+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "O. Diomande",
-      "price": 1750000,
-      "teamId": 933,
-      "teamName": "Nottingham Forest",
-      "dateCreated": "2026-08-12T13:42:53.7789465+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "M. Yang",
-      "price": 1000000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-08-13T10:08:32.5841567+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "B. Arthur",
-      "price": 500000,
-      "teamId": 882,
-      "teamName": "Brentford",
-      "dateCreated": "2026-08-13T10:08:32.5979038+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "L. Hjelde",
-      "price": 500000,
-      "teamId": 501,
-      "teamName": "Sunderland",
-      "dateCreated": "2026-08-13T15:00:06.4256393+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "D. Spence",
-      "price": 2500000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-08-17T18:01:45.364711+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "E. Ünal",
-      "price": 1000000,
-      "teamId": 494,
-      "teamName": "AFC Bournemouth",
-      "dateCreated": "2026-08-17T18:01:45.3706984+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "A. Patterson",
-      "price": 750000,
-      "teamId": 501,
-      "teamName": "Sunderland",
-      "dateCreated": "2026-08-17T19:46:43.4052711+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "S. Iling",
-      "price": 1500000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-08-17T19:46:43.4185133+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "E. Destan",
-      "price": 500000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-08-17T19:46:43.429301+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "J. Gelhardt",
-      "price": 1250000,
-      "teamId": 864,
-      "teamName": "Leeds United",
-      "dateCreated": "2026-08-17T19:46:43.4408755+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "C. Romero",
-      "price": 2000000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-08-17T20:16:48.7172382+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "T. Adaramola",
-      "price": 750000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-08-18T14:31:44.9706897+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "G. Hamer",
-      "price": 750000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-08-18T15:32:47.3650086+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "A. Khalaili",
-      "price": 1500000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-08-18T15:34:26.5389837+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "L. Gourna-Douath",
-      "price": 750000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-08-18T15:34:53.6065673+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "J. Gelhardt",
-      "price": 1000000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-08-18T15:35:43.2846681+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "N. Mendy",
-      "price": 1000000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-08-18T15:36:16.6715301+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "L. Herrington",
-      "price": 750000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-08-18T15:36:28.2112143+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "A. Ouattara",
-      "price": 1000000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-08-18T15:37:39.1587434+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "J. Enciso",
-      "price": 1500000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-08-18T15:37:56.1608162+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 1,
-      "playerName": "G. Rulli",
-      "price": 3000000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-08-18T15:38:23.2153281+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "Rodri",
-      "price": 3000000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-08-19T13:17:22.8341245+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "G. Vicario",
-      "price": 2000000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-08-19T13:17:22.8397381+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "M. Alleyne",
-      "price": 1500000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-08-19T14:02:40.3377952+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "A. Phillips",
-      "price": 1250000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-08-19T14:02:40.3478991+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "K. Nedeljkovic",
-      "price": 2000000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-08-19T14:02:40.356018+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "S. Bornauw",
-      "price": 750000,
-      "teamId": 864,
-      "teamName": "Leeds United",
-      "dateCreated": "2026-08-19T14:02:40.3674744+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "J. Piroe",
-      "price": 750000,
-      "teamId": 864,
-      "teamName": "Leeds United",
-      "dateCreated": "2026-08-19T14:02:40.373676+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "Y. Konak",
-      "price": 750000,
-      "teamId": 882,
-      "teamName": "Brentford",
-      "dateCreated": "2026-08-19T14:02:40.3834297+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "T. Awoniyi",
-      "price": 1500000,
-      "teamId": 933,
-      "teamName": "Nottingham Forest",
-      "dateCreated": "2026-08-19T14:02:40.3893186+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "H. Clarke",
-      "price": 500000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-08-19T14:02:40.3959057+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "T. Reijnders",
-      "price": 2500000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-08-20T09:02:26.3220552+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "M. Ruggeri",
-      "price": 2000000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-08-20T10:04:31.3256094+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 1,
-      "playerName": "Z. Suzuki",
-      "price": 2500000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-08-20T10:06:09.7058762+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "P. David",
-      "price": 1750000,
-      "teamId": 630,
-      "teamName": "Brighton and Hove Albion",
-      "dateCreated": "2026-08-20T10:09:09.9307495+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "T. Awoniyi",
-      "price": 1000000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-08-20T10:09:55.998252+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "S. Cherif",
-      "price": 1250000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-08-20T10:10:08.8561456+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "Z. Gozo",
-      "price": 1000000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-08-20T10:11:37.3979463+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "N. Elvedi",
-      "price": 1000000,
-      "teamId": 864,
-      "teamName": "Leeds United",
-      "dateCreated": "2026-08-20T10:12:28.1335713+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "A. Dedic",
-      "price": 1750000,
-      "teamId": 503,
-      "teamName": "Newcastle United",
-      "dateCreated": "2026-08-20T10:13:35.0837245+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 1,
-      "playerName": "S. Benda",
-      "price": 1000000,
-      "teamId": 933,
-      "teamName": "Nottingham Forest",
-      "dateCreated": "2026-08-20T10:14:25.1167991+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "G. Hirst",
-      "price": 1250000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-08-21T07:15:37.7501227+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "C. Jones",
-      "price": 2000000,
-      "teamId": 289,
-      "teamName": "Liverpool",
-      "dateCreated": "2026-08-24T12:17:15.1551265+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "E. Konsa",
-      "price": 2000000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-08-24T12:17:15.1672905+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "B. Badiashile",
-      "price": 1500000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-08-24T14:17:22.7001242+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "O. Richards",
-      "price": 1000000,
-      "teamId": 933,
-      "teamName": "Nottingham Forest",
-      "dateCreated": "2026-08-24T14:17:22.7066619+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "B. Johnson",
-      "price": 750000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-08-24T14:17:22.7138527+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "A. Wan-Bissaka",
-      "price": 2000000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-08-24T18:24:16.5657574+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "E. Konsa",
-      "price": 3500000,
-      "teamId": 312,
-      "teamName": "Arsenal",
-      "dateCreated": "2026-08-24T18:25:39.2336496+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "D. Methalie",
-      "price": 1250000,
-      "teamId": 501,
-      "teamName": "Sunderland",
-      "dateCreated": "2026-08-24T18:26:39.4735432+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "Savinho",
-      "price": 2000000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-08-25T14:02:20.6708496+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "S. Byram",
-      "price": 500000,
-      "teamId": 864,
-      "teamName": "Leeds United",
-      "dateCreated": "2026-08-25T14:02:20.6773429+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "C. Baleba",
-      "price": 1250000,
-      "teamId": 630,
-      "teamName": "Brighton and Hove Albion",
-      "dateCreated": "2026-08-26T08:32:47.3268613+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "K. Van Oevelen",
-      "price": 750000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-08-26T08:32:47.334955+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "C. Ramsay",
-      "price": 2000000,
-      "teamId": 289,
-      "teamName": "Liverpool",
-      "dateCreated": "2026-08-26T10:22:04.6444579+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "C. Baleba",
-      "price": 1750000,
-      "teamId": 143,
-      "teamName": "Manchester United",
-      "dateCreated": "2026-08-26T11:26:29.6261427+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "Savinho",
-      "price": 1750000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-08-26T11:27:43.9123065+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "J. Hadjam",
-      "price": 1250000,
-      "teamId": 630,
-      "teamName": "Brighton and Hove Albion",
-      "dateCreated": "2026-08-26T11:28:25.6728358+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 1,
-      "playerName": "D. Bentley",
-      "price": 750000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-08-26T11:29:22.2093708+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 1,
-      "playerName": "M. Gregorio",
-      "price": 1500000,
-      "teamId": 494,
-      "teamName": "AFC Bournemouth",
-      "dateCreated": "2026-08-26T11:29:54.3221479+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "L. De Fougerolles",
-      "price": 750000,
-      "teamId": 689,
-      "teamName": "Fulham",
-      "dateCreated": "2026-08-26T11:30:23.8383062+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "J. Ahoka",
-      "price": 750000,
-      "teamId": 501,
-      "teamName": "Sunderland",
-      "dateCreated": "2026-08-26T11:30:57.0656138+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "A. Disasi",
-      "price": 1750000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-08-27T09:02:46.3374103+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "D. Bakwa",
-      "price": 1500000,
-      "teamId": 933,
-      "teamName": "Nottingham Forest",
-      "dateCreated": "2026-08-27T09:02:46.3481844+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "A. Bouaddi",
-      "price": 3000000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-08-27T14:48:27.8092896+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "A. Disasi",
-      "price": 1250000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-08-27T14:49:30.08928+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "L. Delap",
-      "price": 2000000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-08-28T08:17:47.2050235+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "N. González",
-      "price": 2500000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-08-28T08:17:47.2275201+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "O. Marmoush",
-      "price": 3000000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-08-28T08:17:47.2336062+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "E. Pinnock",
-      "price": 750000,
-      "teamId": 882,
-      "teamName": "Brentford",
-      "dateCreated": "2026-08-28T08:32:46.3206429+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "M. Sarr",
-      "price": 1750000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-08-28T08:47:46.403143+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "M. Akinmboni",
-      "price": 750000,
-      "teamId": 494,
-      "teamName": "AFC Bournemouth",
-      "dateCreated": "2026-08-28T08:47:46.4089679+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "I. Kaboré",
-      "price": 1500000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-08-28T09:02:49.3084159+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "R. Nelson",
-      "price": 2000000,
-      "teamId": 312,
-      "teamName": "Arsenal",
-      "dateCreated": "2026-08-28T09:02:49.3145109+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "J. Seelt",
-      "price": 750000,
-      "teamId": 501,
-      "teamName": "Sunderland",
-      "dateCreated": "2026-08-28T09:02:49.3248633+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "A. Al-Hamadi",
-      "price": 500000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-08-28T09:02:49.3316695+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "L. Goretzka",
-      "price": 2000000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-08-28T15:28:51.563033+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "E. Pinnock",
-      "price": 750000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-08-28T15:29:25.032331+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "M. Cho",
-      "price": 750000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-08-28T15:30:00.7397686+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "E. Palacios",
-      "price": 1250000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-08-28T15:30:44.8154634+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "N. González",
-      "price": 1500000,
-      "teamId": 503,
-      "teamName": "Newcastle United",
-      "dateCreated": "2026-08-28T15:32:01.1005695+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "L. Delap",
-      "price": 1750000,
-      "teamId": 933,
-      "teamName": "Nottingham Forest",
-      "dateCreated": "2026-08-28T15:32:37.596006+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "O. Marmoush",
-      "price": 3500000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-08-28T15:34:17.6527395+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "E. Martínez",
-      "price": 2500000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-08-31T12:12:44.6974958+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "L. Perri",
-      "price": 1250000,
-      "teamId": 864,
-      "teamName": "Leeds United",
-      "dateCreated": "2026-08-31T12:12:44.714518+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "C. Wiley",
-      "price": 1500000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-08-31T12:57:43.9730453+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "O. Watkins",
-      "price": 5000000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-08-31T12:57:43.9785659+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "D. Muñoz",
-      "price": 3000000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-08-31T14:42:41.5061704+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "T. Collyer",
-      "price": 1250000,
-      "teamId": 143,
-      "teamName": "Manchester United",
-      "dateCreated": "2026-08-31T14:57:40.4912666+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "N. Jackson",
-      "price": 3000000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-08-31T14:57:40.4970232+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "T. Bindon",
-      "price": 1000000,
-      "teamId": 933,
-      "teamName": "Nottingham Forest",
-      "dateCreated": "2026-08-31T14:57:40.5036866+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "M. Brau",
-      "price": 500000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-08-31T14:57:40.51104+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "K. Andrews",
-      "price": 500000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-08-31T14:57:40.5166535+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "D. Fofana",
-      "price": 1500000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-09-01T08:23:43.989867+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "S. Bajcetic",
-      "price": 1500000,
-      "teamId": 289,
-      "teamName": "Liverpool",
-      "dateCreated": "2026-09-01T08:23:43.9956292+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "Souza",
-      "price": 1750000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-09-01T08:23:44.0026898+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "A. Aznou",
-      "price": 1000000,
-      "teamId": 497,
-      "teamName": "Everton",
-      "dateCreated": "2026-09-01T08:23:44.0087768+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "L. Semedo",
-      "price": 750000,
-      "teamId": 501,
-      "teamName": "Sunderland",
-      "dateCreated": "2026-09-01T08:23:44.0144333+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "O. Hutchinson",
-      "price": 1500000,
-      "teamId": 933,
-      "teamName": "Nottingham Forest",
-      "dateCreated": "2026-09-01T08:23:44.0212938+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "N. Jackson",
-      "price": 3000000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-09-01T08:28:04.455749+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "M. Cisse",
-      "price": 1500000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-09-01T08:28:46.1125679+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 1,
-      "playerName": "E. Martínez",
-      "price": 2500000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-09-01T08:30:40.141991+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "M. Diouf",
-      "price": 1750000,
-      "teamId": 882,
-      "teamName": "Brentford",
-      "dateCreated": "2026-09-01T08:33:11.6268416+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "S. Mfuni",
-      "price": 500000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-09-01T08:37:28.6248806+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 1,
-      "playerName": "M. Zetterer",
-      "price": 1000000,
-      "teamId": 864,
-      "teamName": "Leeds United",
-      "dateCreated": "2026-09-01T08:38:12.0726231+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "A. Elias",
-      "price": 3000000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-09-01T08:39:41.2769185+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "B. Barcola",
-      "price": 3000000,
-      "teamId": 289,
-      "teamName": "Liverpool",
-      "dateCreated": "2026-09-01T08:40:37.1211558+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "D. Muñoz",
-      "price": 2500000,
-      "teamId": 933,
-      "teamName": "Nottingham Forest",
-      "dateCreated": "2026-09-01T08:47:28.756374+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "F. Vieira",
-      "price": 2500000,
-      "teamId": 312,
-      "teamName": "Arsenal",
-      "dateCreated": "2026-09-01T13:42:41.4534208+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "M. Guiu",
-      "price": 1500000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-09-01T14:42:40.9124492+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "M. Moore",
-      "price": 1500000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-09-01T14:42:40.9194556+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "G. Jesus",
-      "price": 2500000,
-      "teamId": 312,
-      "teamName": "Arsenal",
-      "dateCreated": "2026-09-01T19:27:41.1336405+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "R. Sánchez",
-      "price": 2500000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-09-01T20:12:41.1394068+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "D. Essugo",
-      "price": 1500000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-09-01T20:12:41.1472743+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "H. Elliott",
-      "price": 2000000,
-      "teamId": 289,
-      "teamName": "Liverpool",
-      "dateCreated": "2026-09-01T20:12:41.1620197+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "A. Bah",
-      "price": 1500000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-09-01T20:12:41.1713043+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "E. Nwaneri",
-      "price": 2500000,
-      "teamId": 312,
-      "teamName": "Arsenal",
-      "dateCreated": "2026-09-01T20:12:41.1852916+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "K. Danso",
-      "price": 1750000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-09-01T20:12:41.2221091+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "K. Takai",
-      "price": 1250000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-09-01T20:12:41.2379486+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "P. Sarr",
-      "price": 1750000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-09-01T20:12:41.2461195+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "N. Patterson",
-      "price": 1000000,
-      "teamId": 497,
-      "teamName": "Everton",
-      "dateCreated": "2026-09-01T20:12:41.250196+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "Beto",
-      "price": 2000000,
-      "teamId": 497,
-      "teamName": "Everton",
-      "dateCreated": "2026-09-01T20:12:41.2585045+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "B. Sosa",
-      "price": 1250000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-09-01T20:12:41.2641058+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "N. Woltemade",
-      "price": 2500000,
-      "teamId": 503,
-      "teamName": "Newcastle United",
-      "dateCreated": "2026-09-01T20:12:41.2708228+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "C. Drameh",
-      "price": 750000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-09-01T20:12:41.2794667+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "L. Millar",
-      "price": 750000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-09-01T20:12:41.2854217+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "E. Cashin",
-      "price": 750000,
-      "teamId": 630,
-      "teamName": "Brighton and Hove Albion",
-      "dateCreated": "2026-09-01T20:12:41.296103+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "I. Julio",
-      "price": 1250000,
-      "teamId": 630,
-      "teamName": "Brighton and Hove Albion",
-      "dateCreated": "2026-09-01T20:12:41.296103+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "W. Gnonto",
-      "price": 750000,
-      "teamId": 864,
-      "teamName": "Leeds United",
-      "dateCreated": "2026-09-01T20:12:41.3075973+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "L. Ramazani",
-      "price": 750000,
-      "teamId": 864,
-      "teamName": "Leeds United",
-      "dateCreated": "2026-09-01T20:12:41.3155572+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "Morato",
-      "price": 1250000,
-      "teamId": 933,
-      "teamName": "Nottingham Forest",
-      "dateCreated": "2026-09-01T20:12:41.3222297+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "C. Humphreys",
-      "price": 500000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-09-01T20:12:41.3309443+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "L. Kitching",
-      "price": 750000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-09-01T20:12:41.3372736+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "E. Fernández",
-      "price": 3500000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-09-02T06:42:39.3217193+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "I. Ndiaye",
-      "price": 1750000,
-      "teamId": 497,
-      "teamName": "Everton",
-      "dateCreated": "2026-09-02T06:57:41.7849617+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "T. Adarabioyo",
-      "price": 1750000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-09-02T07:42:40.6236867+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "M. Mudryk",
-      "price": 1500000,
-      "teamId": 211,
-      "teamName": "Chelsea",
-      "dateCreated": "2026-09-02T07:42:40.6303221+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "J. Grealish",
-      "price": 2000000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-09-02T07:42:40.6458105+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "T. Setford",
-      "price": 2000000,
-      "teamId": 312,
-      "teamName": "Arsenal",
-      "dateCreated": "2026-09-02T07:57:39.63763+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "D. Scarlett",
-      "price": 1500000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-09-02T07:57:39.64452+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "T. Iroegbunam",
-      "price": 1250000,
-      "teamId": 497,
-      "teamName": "Everton",
-      "dateCreated": "2026-09-02T07:57:39.6538395+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "A. Cozier-Duberry",
-      "price": 1000000,
-      "teamId": 630,
-      "teamName": "Brighton and Hove Albion",
-      "dateCreated": "2026-09-02T07:57:39.6603343+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "C. Ogbene",
-      "price": 500000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-09-02T07:57:39.6664152+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 1,
-      "playerName": "O. Dovin",
-      "price": 1000000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-09-02T07:57:39.673715+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "R. Rodrigues",
-      "price": 500000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-09-02T08:07:56.6376138+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "T. Harwood-Bellis",
-      "price": 1750000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-09-02T09:04:57.7474599+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "I. Mbaye",
-      "price": 1250000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-09-02T09:05:39.4194893+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "C. Àndrés",
-      "price": 1000000,
-      "teamId": 630,
-      "teamName": "Brighton and Hove Albion",
-      "dateCreated": "2026-09-02T09:06:13.6694082+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "B. Chilwell",
-      "price": 1250000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-09-02T09:07:25.1539638+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "Q. Timber",
-      "price": 1250000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-09-02T09:07:48.7512262+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "D. Osorio",
-      "price": 1000000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-09-02T09:08:15.8245761+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "H. Ahanor",
-      "price": 1250000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-09-02T09:08:34.8298921+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "J. Grealish",
-      "price": 1750000,
-      "teamId": 497,
-      "teamName": "Everton",
-      "dateCreated": "2026-09-02T09:09:39.7818991+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "A. Maitland-Niles",
-      "price": 1250000,
-      "teamId": 497,
-      "teamName": "Everton",
-      "dateCreated": "2026-09-02T09:09:59.1633145+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "D. Affengruber",
-      "price": 1000000,
-      "teamId": 689,
-      "teamName": "Fulham",
-      "dateCreated": "2026-09-02T09:10:44.5093607+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "H. Larsson",
-      "price": 1000000,
-      "teamId": 689,
-      "teamName": "Fulham",
-      "dateCreated": "2026-09-02T09:11:31.8849918+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "M. Angel",
-      "price": 750000,
-      "teamId": 689,
-      "teamName": "Fulham",
-      "dateCreated": "2026-09-02T09:11:59.2346393+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "S. Thomas",
-      "price": 1250000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-09-02T09:12:35.4035595+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "T. Iroegbunam",
-      "price": 1000000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-09-02T09:13:20.5324576+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "C. Mouzakitis",
-      "price": 1000000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-09-02T09:13:24.5438178+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "B. Norton-Cuffy",
-      "price": 1000000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-09-02T09:15:13.8135489+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "R. Vaz",
-      "price": 750000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-09-02T09:15:48.8025151+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "I. Ansah",
-      "price": 750000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-09-02T09:16:18.4646876+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "Z. Flemming",
-      "price": 1250000,
-      "teamId": 971,
-      "teamName": "Ipswich Town",
-      "dateCreated": "2026-09-02T09:17:15.8680754+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "M. Bard",
-      "price": 1000000,
-      "teamId": 864,
-      "teamName": "Leeds United",
-      "dateCreated": "2026-09-02T09:18:06.8711982+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "J. Bahoya",
-      "price": 1000000,
-      "teamId": 864,
-      "teamName": "Leeds United",
-      "dateCreated": "2026-09-02T09:18:39.3801909+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "I. Ndiaye",
-      "price": 2000000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-09-02T09:23:12.2914167+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "E. Fernández",
-      "price": 3000000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-09-02T09:24:46.1755897+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "M. Fernandez",
-      "price": 1750000,
-      "teamId": 503,
-      "teamName": "Newcastle United",
-      "dateCreated": "2026-09-02T09:28:15.9221226+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "K. Danso",
-      "price": 1250000,
-      "teamId": 501,
-      "teamName": "Sunderland",
-      "dateCreated": "2026-09-02T09:29:03.4236364+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "M. Fofana",
-      "price": 750000,
-      "teamId": 501,
-      "teamName": "Sunderland",
-      "dateCreated": "2026-09-02T09:30:36.0304665+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "T. Adarabioyo",
-      "price": 1750000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-09-02T09:31:22.5660112+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "M. Mudryk",
-      "price": 1500000,
-      "teamId": 406,
-      "teamName": "Tottenham Hotspur",
-      "dateCreated": "2026-09-02T09:32:01.8212801+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "J. Devenny",
-      "price": 1500000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-09-02T11:57:40.6567883+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "N. Clyne",
-      "price": 1250000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-09-02T12:12:41.7510147+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "S. Adingra",
-      "price": 1000000,
-      "teamId": 501,
-      "teamName": "Sunderland",
-      "dateCreated": "2026-09-02T19:00:27.4953267+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 4,
-      "playerName": "C. Echeverri",
-      "price": 2000000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-09-04T06:27:41.5789129+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "G. Martinelli",
-      "price": 2000000,
-      "teamId": 312,
-      "teamName": "Arsenal",
-      "dateCreated": "2026-09-04T06:27:41.5881403+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "L. Bailey",
-      "price": 1500000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-09-04T06:27:41.5881403+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "R. Esse",
-      "price": 750000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-09-07T13:12:27.2106546+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 8,
-      "playerName": "J. Rak-Sakyi",
-      "price": 750000,
-      "teamId": 498,
-      "teamName": "Crystal Palace",
-      "dateCreated": "2026-09-07T13:12:27.2195325+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "M. Jacob",
-      "price": 500000,
-      "teamId": 553,
-      "teamName": "Hull City",
-      "dateCreated": "2026-09-07T13:12:27.2331491+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "L. Shahar",
-      "price": 750000,
-      "teamId": 503,
-      "teamName": "Newcastle United",
-      "dateCreated": "2026-09-07T13:42:06.793334+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "G. Hemmings",
-      "price": 1500000,
-      "teamId": 502,
-      "teamName": "Aston Villa",
-      "dateCreated": "2026-09-11T15:18:13.4503639+00:00"
-    },
-    {
-      "mutationType": 2,
-      "playerPosition": 2,
-      "playerName": "L. De Fougerolles",
-      "price": 750000,
-      "teamId": 689,
-      "teamName": "Fulham",
-      "dateCreated": "2026-09-18T13:44:19.6908828+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "Y. Gboho",
-      "price": 750000,
-      "teamId": 1060,
-      "teamName": "Coventry City",
-      "dateCreated": "2026-10-22T12:25:15.6841903+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 8,
-      "playerName": "L. Koumas",
-      "price": 1500000,
-      "teamId": 289,
-      "teamName": "Liverpool",
-      "dateCreated": "2026-10-22T12:25:46.0291596+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 2,
-      "playerName": "K. Braithwaite",
-      "price": 1750000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-10-22T12:28:21.1779413+00:00"
-    },
-    {
-      "mutationType": 1,
-      "playerPosition": 4,
-      "playerName": "F. Samba",
-      "price": 1500000,
-      "teamId": 295,
-      "teamName": "Manchester City",
-      "dateCreated": "2026-10-22T12:28:55.2819584+00:00"
-    }
-  ],
+  "transferFeed": [],
   "standings": null,
-  "currentMarketRoundId": 7540,
+  "currentMarketRoundId": 7541,
   "marketRoundMatches": [
     {
-      "marketRoundId": 7540,
-      "matchId": 66320,
+      "marketRoundId": 7541,
+      "matchId": 66305,
       "captainSelectionLockDateTime": null,
       "calculationStatus": 0,
-      "homeTeamId": 553,
-      "awayTeamId": 864,
-      "dateModified": "2026-07-27T19:25:34.0349783+00:00"
+      "homeTeamId": 211,
+      "awayTeamId": 503,
+      "dateModified": "2026-07-27T19:25:45.5503808+00:00"
     },
     {
-      "marketRoundId": 7540,
-      "matchId": 66309,
+      "marketRoundId": 7541,
+      "matchId": 66239,
       "captainSelectionLockDateTime": null,
       "calculationStatus": 0,
-      "homeTeamId": 689,
-      "awayTeamId": 312,
-      "dateModified": "2026-07-27T19:25:33.3809928+00:00"
+      "homeTeamId": 933,
+      "awayTeamId": 689,
+      "dateModified": "2026-07-27T19:25:44.9908567+00:00"
     },
     {
-      "marketRoundId": 7540,
-      "matchId": 66301,
+      "marketRoundId": 7541,
+      "matchId": 66209,
       "captainSelectionLockDateTime": null,
       "calculationStatus": 0,
-      "homeTeamId": 503,
-      "awayTeamId": 933,
-      "dateModified": "2026-07-27T19:25:32.9094158+00:00"
+      "homeTeamId": 630,
+      "awayTeamId": 143,
+      "dateModified": "2026-07-27T19:25:44.5003788+00:00"
     },
     {
-      "marketRoundId": 7540,
-      "matchId": 66248,
+      "marketRoundId": 7541,
+      "matchId": 66192,
       "captainSelectionLockDateTime": null,
       "calculationStatus": 0,
-      "homeTeamId": 143,
-      "awayTeamId": 501,
-      "dateModified": "2026-07-27T19:25:32.4723022+00:00"
+      "homeTeamId": 289,
+      "awayTeamId": 1060,
+      "dateModified": "2026-07-27T19:25:43.9806913+00:00"
     },
     {
-      "marketRoundId": 7540,
-      "matchId": 66202,
+      "marketRoundId": 7541,
+      "matchId": 66179,
       "captainSelectionLockDateTime": null,
       "calculationStatus": 0,
-      "homeTeamId": 971,
-      "awayTeamId": 211,
-      "dateModified": "2026-07-27T19:25:32.0044383+00:00"
+      "homeTeamId": 864,
+      "awayTeamId": 497,
+      "dateModified": "2026-07-27T19:25:43.4282859+00:00"
     },
     {
-      "marketRoundId": 7540,
-      "matchId": 66144,
+      "marketRoundId": 7541,
+      "matchId": 66176,
       "captainSelectionLockDateTime": null,
       "calculationStatus": 0,
-      "homeTeamId": 1060,
-      "awayTeamId": 882,
-      "dateModified": "2026-07-27T19:25:31.5413713+00:00"
+      "homeTeamId": 494,
+      "awayTeamId": 502,
+      "dateModified": "2026-07-27T19:25:42.8959788+00:00"
     },
     {
-      "marketRoundId": 7540,
-      "matchId": 66082,
+      "marketRoundId": 7541,
+      "matchId": 66136,
       "captainSelectionLockDateTime": null,
       "calculationStatus": 0,
-      "homeTeamId": 498,
-      "awayTeamId": 494,
-      "dateModified": "2026-07-27T19:25:31.0089529+00:00"
+      "homeTeamId": 882,
+      "awayTeamId": 498,
+      "dateModified": "2026-07-27T19:25:42.3039541+00:00"
     },
     {
-      "marketRoundId": 7540,
-      "matchId": 66033,
+      "marketRoundId": 7541,
+      "matchId": 66020,
       "captainSelectionLockDateTime": null,
       "calculationStatus": 0,
-      "homeTeamId": 497,
-      "awayTeamId": 295,
-      "dateModified": "2026-07-27T19:25:30.3825336+00:00"
+      "homeTeamId": 295,
+      "awayTeamId": 406,
+      "dateModified": "2026-07-27T19:25:41.6200347+00:00"
     },
     {
-      "marketRoundId": 7540,
-      "matchId": 65983,
+      "marketRoundId": 7541,
+      "matchId": 65981,
       "captainSelectionLockDateTime": null,
       "calculationStatus": 0,
-      "homeTeamId": 502,
-      "awayTeamId": 289,
-      "dateModified": "2026-07-27T19:25:27.6782565+00:00"
+      "homeTeamId": 312,
+      "awayTeamId": 971,
+      "dateModified": "2026-07-27T19:25:40.8635825+00:00"
     },
     {
-      "marketRoundId": 7540,
-      "matchId": 65974,
+      "marketRoundId": 7541,
+      "matchId": 65973,
       "captainSelectionLockDateTime": null,
       "calculationStatus": 0,
-      "homeTeamId": 406,
-      "awayTeamId": 630,
-      "dateModified": "2026-07-27T19:25:26.5801587+00:00"
+      "homeTeamId": 501,
+      "awayTeamId": 553,
+      "dateModified": "2026-07-27T19:25:39.9633529+00:00"
     }
   ],
   "marketRoundEnriched": {
-    "marketRoundId": 7540,
+    "marketRoundId": 7541,
     "marketId": 314,
-    "matchOfWeekId": 65983,
-    "captainFactor": 3,
-    "deadline": "2026-12-29T19:30:00+00:00",
-    "gamePhaseId": 1139
+    "matchOfWeekId": 66020,
+    "captainFactor": 2,
+    "deadline": "2027-01-01T20:00:00+00:00",
+    "gamePhaseId": 1140
   },
   "playerAvailability": null
 }
