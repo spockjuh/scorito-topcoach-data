@@ -2,7 +2,7 @@
   "competition": "uk",
   "marketId": 314,
   "name": "TopCoach UK (Premier League)",
-  "fetchedAt": "2026-12-30T13:44:59.266140+00:00",
+  "fetchedAt": "2026-12-30T23:38:02.764706+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 314,
@@ -874,8 +874,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1214982,
-      "playerId": 51761,
+      "teamPlayerId": 1210905,
+      "playerId": 7429,
+      "points": -24
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 687353,
+      "playerId": 19925,
       "points": -24
     },
     {
@@ -886,14 +892,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1210905,
-      "playerId": 7429,
-      "points": -24
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 687353,
-      "playerId": 19925,
+      "teamPlayerId": 1214982,
+      "playerId": 51761,
       "points": -24
     },
     {
@@ -907,18 +907,6 @@
       "teamPlayerId": 874722,
       "playerId": 30008,
       "points": -16
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 941401,
-      "playerId": 59949,
-      "points": -12
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 941625,
-      "playerId": 2412,
-      "points": -12
     },
     {
       "marketId": 314,
@@ -940,38 +928,326 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 48523,
-      "playerId": 15688,
-      "points": -4
+      "teamPlayerId": 941401,
+      "playerId": 59949,
+      "points": -12
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1211109,
-      "playerId": 51292,
+      "teamPlayerId": 941625,
+      "playerId": 2412,
+      "points": -12
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 879322,
+      "playerId": 29364,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1203550,
-      "playerId": 52712,
+      "teamPlayerId": 1220113,
+      "playerId": 54525,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1196840,
+      "playerId": 9243,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220549,
+      "playerId": 53988,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 897476,
+      "playerId": 9508,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 557348,
+      "playerId": 34680,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 360634,
+      "playerId": 9211,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1210648,
+      "playerId": 30284,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 940831,
+      "playerId": 59893,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1218011,
+      "playerId": 44790,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 863867,
+      "playerId": 22285,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1215176,
+      "playerId": 61740,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1186360,
+      "playerId": 4170,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1196598,
+      "playerId": 29191,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 875287,
+      "playerId": 37008,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1187389,
+      "playerId": 43879,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 871266,
+      "playerId": 24955,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 941580,
+      "playerId": 40155,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1203470,
+      "playerId": 53741,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 383116,
+      "playerId": 18933,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 881673,
+      "playerId": 54048,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220539,
+      "playerId": 24430,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1195840,
+      "playerId": 46223,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 988642,
+      "playerId": 50817,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 986927,
+      "playerId": 55203,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1217958,
+      "playerId": 48156,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220562,
+      "playerId": 41417,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1200017,
+      "playerId": 38405,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 872015,
+      "playerId": 9895,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 940829,
+      "playerId": 50487,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 576454,
+      "playerId": 38587,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1069138,
+      "playerId": 54237,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 891596,
+      "playerId": 53573,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 664315,
+      "playerId": 20674,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 875174,
+      "playerId": 24066,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 901117,
+      "playerId": 33920,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 901745,
+      "playerId": 21705,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1219932,
+      "playerId": 61914,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1208234,
+      "playerId": 58418,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1225002,
+      "playerId": 58971,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 941237,
+      "playerId": 37507,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1199359,
+      "playerId": 4097,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220557,
+      "playerId": 52928,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1195806,
+      "playerId": 4351,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 823751,
+      "playerId": 23640,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 940830,
+      "playerId": 21683,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 872564,
+      "playerId": 23996,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 862860,
+      "playerId": 34109,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220491,
+      "playerId": 53003,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 923302,
+      "playerId": 47337,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 940857,
+      "playerId": 18891,
       "points": 0
     },
     {
       "marketId": 314,
       "teamPlayerId": 962360,
       "playerId": 43615,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1195978,
-      "playerId": 53215,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 854094,
-      "playerId": 53981,
       "points": 0
     },
     {
@@ -988,14 +1264,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 940831,
-      "playerId": 59893,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 941309,
-      "playerId": 45152,
+      "teamPlayerId": 355055,
+      "playerId": 34746,
       "points": 0
     },
     {
@@ -1006,20 +1276,14 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 941309,
+      "playerId": 45152,
+      "points": 0
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 1025250,
       "playerId": 15853,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 940893,
-      "playerId": 59897,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220539,
-      "playerId": 24430,
       "points": 0
     },
     {
@@ -1030,50 +1294,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 557348,
-      "playerId": 34680,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 823751,
-      "playerId": 23640,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 875287,
-      "playerId": 37008,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1196598,
-      "playerId": 29191,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 355055,
-      "playerId": 34746,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 383116,
-      "playerId": 18933,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1210648,
-      "playerId": 30284,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1187389,
-      "playerId": 43879,
+      "teamPlayerId": 1211109,
+      "playerId": 51292,
       "points": 0
     },
     {
@@ -1084,176 +1306,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 872564,
-      "playerId": 23996,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1217958,
-      "playerId": 48156,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 904028,
-      "playerId": 58977,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 879322,
-      "playerId": 29364,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220113,
-      "playerId": 54525,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1225002,
-      "playerId": 58971,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220549,
-      "playerId": 53988,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1219932,
-      "playerId": 61914,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 986927,
-      "playerId": 55203,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 940829,
-      "playerId": 50487,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1218011,
-      "playerId": 44790,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 835435,
-      "playerId": 14179,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 941108,
-      "playerId": 49062,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 988642,
-      "playerId": 50817,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220562,
-      "playerId": 41417,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1224890,
-      "playerId": 50166,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 901745,
-      "playerId": 21705,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1195840,
-      "playerId": 46223,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 871266,
-      "playerId": 24955,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1196840,
-      "playerId": 9243,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1186360,
-      "playerId": 4170,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 941580,
-      "playerId": 40155,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 897476,
-      "playerId": 9508,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 360634,
-      "playerId": 9211,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1215176,
-      "playerId": 61740,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 941237,
-      "playerId": 37507,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 863867,
-      "playerId": 22285,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1203470,
-      "playerId": 53741,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 875174,
-      "playerId": 24066,
+      "teamPlayerId": 940893,
+      "playerId": 59897,
       "points": 0
     },
     {
@@ -1264,176 +1318,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 872015,
-      "playerId": 9895,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 880164,
-      "playerId": 54559,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220491,
-      "playerId": 53003,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1027869,
-      "playerId": 34276,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 986925,
-      "playerId": 54043,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 901117,
-      "playerId": 33920,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 940830,
-      "playerId": 21683,
-      "points": 0
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 870588,
       "playerId": 38376,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 940857,
-      "playerId": 18891,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1208234,
-      "playerId": 58418,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 878203,
-      "playerId": 39827,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1199359,
-      "playerId": 4097,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 673858,
-      "playerId": 47847,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 611155,
-      "playerId": 19215,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 363235,
-      "playerId": 9148,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 825641,
-      "playerId": 20657,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1215267,
-      "playerId": 48966,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 878406,
-      "playerId": 53234,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 968387,
-      "playerId": 57421,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1218188,
-      "playerId": 47899,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 664315,
-      "playerId": 20674,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 62725,
-      "playerId": 23261,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 968228,
-      "playerId": 42892,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 576454,
-      "playerId": 38587,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 924589,
-      "playerId": 59579,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220557,
-      "playerId": 52928,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1200017,
-      "playerId": 38405,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 713398,
-      "playerId": 36967,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1195943,
-      "playerId": 50306,
       "points": 0
     },
     {
@@ -1444,26 +1330,20 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220106,
-      "playerId": 12677,
+      "teamPlayerId": 1204982,
+      "playerId": 20363,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 862860,
-      "playerId": 34109,
+      "teamPlayerId": 611155,
+      "playerId": 19215,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1195806,
-      "playerId": 4351,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 923302,
-      "playerId": 47337,
+      "teamPlayerId": 62725,
+      "playerId": 23261,
       "points": 0
     },
     {
@@ -1474,26 +1354,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1069138,
-      "playerId": 54237,
-      "points": 0
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 863417,
-      "playerId": 55464,
-      "points": 0
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 870587,
       "playerId": 36175,
       "points": 0
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1204982,
-      "playerId": 20363,
+      "teamPlayerId": 1220106,
+      "playerId": 12677,
       "points": 0
     },
     {
@@ -1504,8 +1372,116 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 818286,
-      "playerId": 19623,
+      "teamPlayerId": 1203550,
+      "playerId": 52712,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1195978,
+      "playerId": 53215,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1215267,
+      "playerId": 48966,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 880164,
+      "playerId": 54559,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 825641,
+      "playerId": 20657,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 878406,
+      "playerId": 53234,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1195943,
+      "playerId": 50306,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1027869,
+      "playerId": 34276,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 363235,
+      "playerId": 9148,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1218188,
+      "playerId": 47899,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 863417,
+      "playerId": 55464,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 713398,
+      "playerId": 36967,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 986925,
+      "playerId": 54043,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 968387,
+      "playerId": 57421,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 968228,
+      "playerId": 42892,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 941108,
+      "playerId": 49062,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 924589,
+      "playerId": 59579,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 673858,
+      "playerId": 47847,
+      "points": 0
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 904028,
+      "playerId": 58977,
       "points": 4
     },
     {
@@ -1540,14 +1516,20 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 955630,
-      "playerId": 48999,
-      "points": 16
+      "teamPlayerId": 48523,
+      "playerId": 15688,
+      "points": 12
     },
     {
       "marketId": 314,
       "teamPlayerId": 1222682,
       "playerId": 58408,
+      "points": 16
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 955630,
+      "playerId": 48999,
       "points": 16
     },
     {
@@ -1570,8 +1552,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 898411,
-      "playerId": 9522,
+      "teamPlayerId": 941312,
+      "playerId": 40350,
+      "points": 26
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1197553,
+      "playerId": 50892,
       "points": 28
     },
     {
@@ -1588,6 +1576,12 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 898411,
+      "playerId": 9522,
+      "points": 28
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 878532,
       "playerId": 37651,
       "points": 28
@@ -1596,12 +1590,6 @@
       "marketId": 314,
       "teamPlayerId": 542428,
       "playerId": 19042,
-      "points": 28
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1197553,
-      "playerId": 50892,
       "points": 28
     },
     {
@@ -1630,6 +1618,12 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 968216,
+      "playerId": 52104,
+      "points": 36
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 224246,
       "playerId": 28830,
       "points": 36
@@ -1642,27 +1636,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 968216,
-      "playerId": 52104,
-      "points": 36
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 880284,
       "playerId": 50499,
       "points": 38
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 863873,
-      "playerId": 29303,
-      "points": 40
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 901199,
-      "playerId": 30242,
-      "points": 42
     },
     {
       "marketId": 314,
@@ -1678,9 +1654,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 941312,
-      "playerId": 40350,
-      "points": 50
+      "teamPlayerId": 901199,
+      "playerId": 30242,
+      "points": 60
     },
     {
       "marketId": 314,
@@ -1696,20 +1672,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1160550,
-      "playerId": 44599,
-      "points": 64
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1218162,
       "playerId": 38359,
-      "points": 66
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220537,
-      "playerId": 4014,
       "points": 66
     },
     {
@@ -1720,9 +1684,21 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 1220537,
+      "playerId": 4014,
+      "points": 66
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 608000,
       "playerId": 40005,
       "points": 66
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 863873,
+      "playerId": 29303,
+      "points": 70
     },
     {
       "marketId": 314,
@@ -1744,12 +1720,6 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 677254,
-      "playerId": 32669,
-      "points": 82
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1204198,
       "playerId": 20808,
       "points": 84
@@ -1762,21 +1732,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1211297,
-      "playerId": 20462,
-      "points": 90
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1211053,
       "playerId": 20008,
       "points": 90
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 878023,
-      "playerId": 9950,
-      "points": 92
     },
     {
       "marketId": 314,
@@ -1786,20 +1744,14 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 854094,
+      "playerId": 53981,
+      "points": 102
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 1199224,
       "playerId": 36045,
-      "points": 102
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 930599,
-      "playerId": 34257,
-      "points": 102
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1187938,
-      "playerId": 34360,
       "points": 102
     },
     {
@@ -1810,15 +1762,39 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 1220548,
+      "playerId": 53509,
+      "points": 102
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 930599,
+      "playerId": 34257,
+      "points": 102
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 1158519,
       "playerId": 23642,
       "points": 102
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220548,
-      "playerId": 53509,
+      "teamPlayerId": 1187938,
+      "playerId": 34360,
       "points": 102
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 878203,
+      "playerId": 39827,
+      "points": 102
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 677254,
+      "playerId": 32669,
+      "points": 104
     },
     {
       "marketId": 314,
@@ -1828,8 +1804,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1211323,
-      "playerId": 13198,
+      "teamPlayerId": 1211297,
+      "playerId": 20462,
       "points": 106
     },
     {
@@ -1840,8 +1816,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 12255,
-      "playerId": 4070,
+      "teamPlayerId": 1211323,
+      "playerId": 13198,
+      "points": 106
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 656396,
+      "playerId": 38263,
       "points": 108
     },
     {
@@ -1852,15 +1834,21 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 656396,
-      "playerId": 38263,
+      "teamPlayerId": 643058,
+      "playerId": 1659,
       "points": 108
     },
     {
       "marketId": 314,
-      "teamPlayerId": 643058,
-      "playerId": 1659,
+      "teamPlayerId": 12255,
+      "playerId": 4070,
       "points": 108
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1160550,
+      "playerId": 44599,
+      "points": 110
     },
     {
       "marketId": 314,
@@ -1870,20 +1858,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1226551,
-      "playerId": 55479,
-      "points": 112
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 554987,
-      "playerId": 26651,
-      "points": 114
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1211505,
       "playerId": 59492,
+      "points": 120
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 878023,
+      "playerId": 9950,
       "points": 120
     },
     {
@@ -1894,8 +1876,20 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 835435,
+      "playerId": 14179,
+      "points": 128
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 1096018,
       "playerId": 50915,
+      "points": 128
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1224890,
+      "playerId": 50166,
       "points": 128
     },
     {
@@ -1918,15 +1912,21 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 1208894,
+      "playerId": 1709,
+      "points": 130
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 1217997,
       "playerId": 39090,
       "points": 130
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1208894,
-      "playerId": 1709,
-      "points": 130
+      "teamPlayerId": 818286,
+      "playerId": 19623,
+      "points": 132
     },
     {
       "marketId": 314,
@@ -1942,9 +1942,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 575392,
-      "playerId": 25782,
-      "points": 138
+      "teamPlayerId": 940751,
+      "playerId": 17267,
+      "points": 136
     },
     {
       "marketId": 314,
@@ -1954,32 +1954,32 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 575392,
+      "playerId": 25782,
+      "points": 138
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1226551,
+      "playerId": 55479,
+      "points": 140
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 651426,
       "playerId": 18511,
       "points": 140
     },
     {
       "marketId": 314,
-      "teamPlayerId": 983551,
-      "playerId": 2564,
-      "points": 144
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 875331,
-      "playerId": 45339,
-      "points": 148
+      "teamPlayerId": 1220536,
+      "playerId": 38192,
+      "points": 150
     },
     {
       "marketId": 314,
       "teamPlayerId": 657499,
       "playerId": 3405,
-      "points": 150
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220536,
-      "playerId": 38192,
       "points": 150
     },
     {
@@ -2014,20 +2014,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 872465,
-      "playerId": 20373,
-      "points": 158
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 676223,
       "playerId": 24177,
-      "points": 158
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1210345,
-      "playerId": 58696,
       "points": 158
     },
     {
@@ -2038,14 +2026,20 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 19422,
-      "playerId": 12298,
+      "teamPlayerId": 1210345,
+      "playerId": 58696,
       "points": 158
     },
     {
       "marketId": 314,
-      "teamPlayerId": 940751,
-      "playerId": 17267,
+      "teamPlayerId": 872465,
+      "playerId": 20373,
+      "points": 162
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 554987,
+      "playerId": 26651,
       "points": 168
     },
     {
@@ -2074,14 +2068,20 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 863597,
-      "playerId": 19565,
+      "teamPlayerId": 863437,
+      "playerId": 55476,
       "points": 174
     },
     {
       "marketId": 314,
-      "teamPlayerId": 863437,
-      "playerId": 55476,
+      "teamPlayerId": 983551,
+      "playerId": 2564,
+      "points": 174
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 863597,
+      "playerId": 19565,
       "points": 174
     },
     {
@@ -2104,21 +2104,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 825919,
-      "playerId": 19852,
-      "points": 186
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 880548,
-      "playerId": 36946,
-      "points": 186
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1203469,
       "playerId": 26836,
       "points": 186
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 656355,
+      "playerId": 29327,
+      "points": 190
     },
     {
       "marketId": 314,
@@ -2134,6 +2128,12 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 875331,
+      "playerId": 45339,
+      "points": 194
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 1195711,
       "playerId": 4453,
       "points": 196
@@ -2146,14 +2146,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 875565,
-      "playerId": 1061,
+      "teamPlayerId": 821382,
+      "playerId": 44957,
       "points": 198
     },
     {
       "marketId": 314,
-      "teamPlayerId": 821382,
-      "playerId": 44957,
+      "teamPlayerId": 875565,
+      "playerId": 1061,
       "points": 198
     },
     {
@@ -2170,21 +2170,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 878276,
-      "playerId": 49200,
-      "points": 210
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1218186,
       "playerId": 44654,
       "points": 210
     },
     {
       "marketId": 314,
-      "teamPlayerId": 656355,
-      "playerId": 29327,
-      "points": 214
+      "teamPlayerId": 675269,
+      "playerId": 9101,
+      "points": 210
     },
     {
       "marketId": 314,
@@ -2206,12 +2200,6 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 650575,
-      "playerId": 34202,
-      "points": 222
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 656288,
       "playerId": 18535,
       "points": 222
@@ -2224,9 +2212,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 675269,
-      "playerId": 9101,
-      "points": 222
+      "teamPlayerId": 19422,
+      "playerId": 12298,
+      "points": 228
     },
     {
       "marketId": 314,
@@ -2236,9 +2224,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1214495,
-      "playerId": 48710,
-      "points": 228
+      "teamPlayerId": 828464,
+      "playerId": 23890,
+      "points": 232
     },
     {
       "marketId": 314,
@@ -2248,15 +2236,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 828464,
-      "playerId": 23890,
-      "points": 232
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 880308,
-      "playerId": 51274,
-      "points": 232
+      "teamPlayerId": 1220556,
+      "playerId": 4119,
+      "points": 234
     },
     {
       "marketId": 314,
@@ -2266,20 +2248,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220556,
-      "playerId": 4119,
-      "points": 234
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 533136,
-      "playerId": 5534,
-      "points": 238
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220381,
-      "playerId": 53085,
+      "teamPlayerId": 355281,
+      "playerId": 18828,
       "points": 240
     },
     {
@@ -2290,9 +2260,21 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 355281,
-      "playerId": 18828,
-      "points": 240
+      "teamPlayerId": 656220,
+      "playerId": 11705,
+      "points": 242
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1214495,
+      "playerId": 48710,
+      "points": 244
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 880308,
+      "playerId": 51274,
+      "points": 244
     },
     {
       "marketId": 314,
@@ -2302,14 +2284,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1217943,
-      "playerId": 15199,
-      "points": 252
+      "teamPlayerId": 1203549,
+      "playerId": 16638,
+      "points": 250
     },
     {
       "marketId": 314,
-      "teamPlayerId": 224472,
-      "playerId": 12279,
+      "teamPlayerId": 1217943,
+      "playerId": 15199,
       "points": 252
     },
     {
@@ -2326,14 +2308,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 946540,
-      "playerId": 47983,
+      "teamPlayerId": 1211299,
+      "playerId": 44760,
       "points": 258
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1211299,
-      "playerId": 44760,
+      "teamPlayerId": 946540,
+      "playerId": 47983,
       "points": 258
     },
     {
@@ -2344,50 +2326,32 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1203549,
-      "playerId": 16638,
-      "points": 262
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1211105,
-      "playerId": 3486,
-      "points": 262
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1205115,
       "playerId": 15151,
       "points": 264
     },
     {
       "marketId": 314,
-      "teamPlayerId": 348576,
-      "playerId": 934,
-      "points": 264
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 656220,
-      "playerId": 11705,
+      "teamPlayerId": 1211105,
+      "playerId": 3486,
       "points": 266
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220564,
-      "playerId": 40586,
-      "points": 266
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 968389,
-      "playerId": 52300,
+      "teamPlayerId": 1220381,
+      "playerId": 53085,
       "points": 268
     },
     {
       "marketId": 314,
       "teamPlayerId": 1215255,
       "playerId": 52679,
+      "points": 268
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 968389,
+      "playerId": 52300,
       "points": 268
     },
     {
@@ -2404,15 +2368,21 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 878429,
-      "playerId": 37188,
+      "teamPlayerId": 1218882,
+      "playerId": 34631,
       "points": 276
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1218882,
-      "playerId": 34631,
+      "teamPlayerId": 348576,
+      "playerId": 934,
       "points": 276
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 533136,
+      "playerId": 5534,
+      "points": 284
     },
     {
       "marketId": 314,
@@ -2422,33 +2392,33 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1223594,
-      "playerId": 23767,
-      "points": 286
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1220568,
       "playerId": 26272,
       "points": 286
     },
     {
       "marketId": 314,
-      "teamPlayerId": 656369,
-      "playerId": 43845,
+      "teamPlayerId": 825919,
+      "playerId": 19852,
       "points": 288
     },
     {
       "marketId": 314,
-      "teamPlayerId": 878261,
-      "playerId": 53880,
-      "points": 290
+      "teamPlayerId": 1199382,
+      "playerId": 21682,
+      "points": 294
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1218043,
-      "playerId": 57962,
-      "points": 296
+      "teamPlayerId": 1220564,
+      "playerId": 40586,
+      "points": 294
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 561789,
+      "playerId": 23807,
+      "points": 294
     },
     {
       "marketId": 314,
@@ -2458,27 +2428,27 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 878429,
+      "playerId": 37188,
+      "points": 298
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 876062,
       "playerId": 44040,
       "points": 300
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1199382,
-      "playerId": 21682,
+      "teamPlayerId": 1218286,
+      "playerId": 34186,
       "points": 306
     },
     {
       "marketId": 314,
-      "teamPlayerId": 561789,
-      "playerId": 23807,
-      "points": 306
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1206490,
-      "playerId": 32074,
-      "points": 306
+      "teamPlayerId": 818789,
+      "playerId": 12149,
+      "points": 310
     },
     {
       "marketId": 314,
@@ -2494,26 +2464,32 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 1218043,
+      "playerId": 57962,
+      "points": 312
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1203552,
+      "playerId": 40675,
+      "points": 312
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1223594,
+      "playerId": 23767,
+      "points": 314
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 856279,
       "playerId": 36919,
       "points": 316
     },
     {
       "marketId": 314,
-      "teamPlayerId": 818789,
-      "playerId": 12149,
-      "points": 316
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1218286,
-      "playerId": 34186,
-      "points": 318
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1203551,
-      "playerId": 37711,
+      "teamPlayerId": 878276,
+      "playerId": 49200,
       "points": 324
     },
     {
@@ -2530,32 +2506,20 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220474,
-      "playerId": 15113,
-      "points": 330
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1218392,
-      "playerId": 36929,
-      "points": 332
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 940806,
-      "playerId": 4456,
-      "points": 332
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 940833,
       "playerId": 59892,
       "points": 336
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1203552,
-      "playerId": 40675,
+      "teamPlayerId": 878261,
+      "playerId": 53880,
+      "points": 336
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 880548,
+      "playerId": 36946,
       "points": 336
     },
     {
@@ -2566,26 +2530,26 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 822971,
-      "playerId": 32373,
-      "points": 342
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1185870,
       "playerId": 3125,
       "points": 342
     },
     {
       "marketId": 314,
-      "teamPlayerId": 940886,
-      "playerId": 26696,
+      "teamPlayerId": 822971,
+      "playerId": 32373,
       "points": 342
     },
     {
       "marketId": 314,
-      "teamPlayerId": 871279,
-      "playerId": 54602,
+      "teamPlayerId": 1220474,
+      "playerId": 15113,
+      "points": 342
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 940806,
+      "playerId": 4456,
       "points": 348
     },
     {
@@ -2596,15 +2560,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 825835,
-      "playerId": 34094,
+      "teamPlayerId": 1203551,
+      "playerId": 37711,
       "points": 352
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 878417,
-      "playerId": 33092,
-      "points": 354
     },
     {
       "marketId": 314,
@@ -2614,9 +2572,33 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 224472,
+      "playerId": 12279,
+      "points": 354
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1218392,
+      "playerId": 36929,
+      "points": 354
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 656369,
+      "playerId": 43845,
+      "points": 358
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 874724,
       "playerId": 32899,
       "points": 368
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 650575,
+      "playerId": 34202,
+      "points": 372
     },
     {
       "marketId": 314,
@@ -2626,8 +2608,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 988858,
-      "playerId": 3996,
+      "teamPlayerId": 878417,
+      "playerId": 33092,
       "points": 376
     },
     {
@@ -2644,8 +2626,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1211319,
-      "playerId": 42706,
+      "teamPlayerId": 871279,
+      "playerId": 54602,
+      "points": 382
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 289748,
+      "playerId": 4435,
       "points": 384
     },
     {
@@ -2659,18 +2647,6 @@
       "teamPlayerId": 1210347,
       "playerId": 24802,
       "points": 388
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 698436,
-      "playerId": 44839,
-      "points": 390
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1211295,
-      "playerId": 38506,
-      "points": 390
     },
     {
       "marketId": 314,
@@ -2692,15 +2668,27 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 940886,
+      "playerId": 26696,
+      "points": 402
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 861486,
       "playerId": 45489,
       "points": 402
     },
     {
       "marketId": 314,
-      "teamPlayerId": 656213,
-      "playerId": 43976,
-      "points": 402
+      "teamPlayerId": 1211295,
+      "playerId": 38506,
+      "points": 406
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 872252,
+      "playerId": 33944,
+      "points": 408
     },
     {
       "marketId": 314,
@@ -2710,8 +2698,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 872252,
-      "playerId": 33944,
+      "teamPlayerId": 1206490,
+      "playerId": 32074,
       "points": 408
     },
     {
@@ -2722,39 +2710,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1218390,
-      "playerId": 34749,
-      "points": 420
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 655061,
-      "playerId": 19218,
-      "points": 420
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 8780,
-      "playerId": 1110,
-      "points": 420
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 880309,
-      "playerId": 30511,
-      "points": 424
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 901250,
-      "playerId": 50848,
-      "points": 426
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1203453,
-      "playerId": 48014,
-      "points": 426
+      "teamPlayerId": 698436,
+      "playerId": 44839,
+      "points": 412
     },
     {
       "marketId": 314,
@@ -2764,14 +2722,26 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 664243,
-      "playerId": 37150,
+      "teamPlayerId": 901250,
+      "playerId": 50848,
       "points": 426
     },
     {
       "marketId": 314,
-      "teamPlayerId": 289748,
-      "playerId": 4435,
+      "teamPlayerId": 1214958,
+      "playerId": 38172,
+      "points": 426
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 403493,
+      "playerId": 23753,
+      "points": 432
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1218390,
+      "playerId": 34749,
       "points": 432
     },
     {
@@ -2788,9 +2758,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1214958,
-      "playerId": 38172,
-      "points": 438
+      "teamPlayerId": 1209975,
+      "playerId": 1377,
+      "points": 440
     },
     {
       "marketId": 314,
@@ -2800,38 +2770,20 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1209975,
-      "playerId": 1377,
-      "points": 440
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220489,
-      "playerId": 44946,
-      "points": 442
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 655619,
-      "playerId": 26422,
+      "teamPlayerId": 1220383,
+      "playerId": 29200,
       "points": 444
     },
     {
       "marketId": 314,
-      "teamPlayerId": 713784,
-      "playerId": 50517,
-      "points": 446
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 829317,
-      "playerId": 15321,
+      "teamPlayerId": 656213,
+      "playerId": 43976,
       "points": 448
     },
     {
       "marketId": 314,
-      "teamPlayerId": 933733,
-      "playerId": 30368,
+      "teamPlayerId": 1211103,
+      "playerId": 59171,
       "points": 450
     },
     {
@@ -2842,9 +2794,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1211103,
-      "playerId": 59171,
-      "points": 450
+      "teamPlayerId": 832145,
+      "playerId": 32816,
+      "points": 454
     },
     {
       "marketId": 314,
@@ -2854,9 +2806,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 875371,
-      "playerId": 20889,
-      "points": 454
+      "teamPlayerId": 355321,
+      "playerId": 34112,
+      "points": 456
     },
     {
       "marketId": 314,
@@ -2866,27 +2818,27 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 403493,
-      "playerId": 23753,
+      "teamPlayerId": 933733,
+      "playerId": 30368,
       "points": 462
     },
     {
       "marketId": 314,
-      "teamPlayerId": 658857,
-      "playerId": 30708,
+      "teamPlayerId": 713784,
+      "playerId": 50517,
       "points": 462
     },
     {
       "marketId": 314,
-      "teamPlayerId": 832145,
-      "playerId": 32816,
-      "points": 466
+      "teamPlayerId": 1211319,
+      "playerId": 42706,
+      "points": 462
     },
     {
       "marketId": 314,
-      "teamPlayerId": 355321,
-      "playerId": 34112,
-      "points": 468
+      "teamPlayerId": 829317,
+      "playerId": 15321,
+      "points": 464
     },
     {
       "marketId": 314,
@@ -2902,8 +2854,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 656215,
-      "playerId": 22755,
+      "teamPlayerId": 1203453,
+      "playerId": 48014,
+      "points": 472
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 655619,
+      "playerId": 26422,
       "points": 474
     },
     {
@@ -2914,21 +2872,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1219198,
-      "playerId": 4135,
+      "teamPlayerId": 1220489,
+      "playerId": 44946,
       "points": 476
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 832118,
-      "playerId": 30257,
-      "points": 478
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1220383,
-      "playerId": 29200,
-      "points": 480
     },
     {
       "marketId": 314,
@@ -2938,27 +2884,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 676034,
-      "playerId": 24471,
-      "points": 492
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 901176,
-      "playerId": 23744,
-      "points": 494
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 662908,
-      "playerId": 34097,
-      "points": 494
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 656298,
-      "playerId": 40013,
-      "points": 494
+      "teamPlayerId": 875371,
+      "playerId": 20889,
+      "points": 482
     },
     {
       "marketId": 314,
@@ -2968,8 +2896,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 822929,
-      "playerId": 10497,
+      "teamPlayerId": 8780,
+      "playerId": 1110,
       "points": 498
     },
     {
@@ -2986,9 +2914,27 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220558,
-      "playerId": 33442,
+      "teamPlayerId": 655061,
+      "playerId": 19218,
+      "points": 504
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 832118,
+      "playerId": 30257,
+      "points": 506
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 822929,
+      "playerId": 10497,
       "points": 510
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 825835,
+      "playerId": 34094,
+      "points": 512
     },
     {
       "marketId": 314,
@@ -2998,27 +2944,45 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 873581,
-      "playerId": 29047,
-      "points": 514
+      "teamPlayerId": 988858,
+      "playerId": 3996,
+      "points": 518
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1199056,
-      "playerId": 30274,
+      "teamPlayerId": 656215,
+      "playerId": 22755,
       "points": 520
     },
     {
       "marketId": 314,
-      "teamPlayerId": 376072,
-      "playerId": 4247,
-      "points": 520
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 686313,
-      "playerId": 48302,
+      "teamPlayerId": 1220558,
+      "playerId": 33442,
       "points": 522
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 901176,
+      "playerId": 23744,
+      "points": 522
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 656298,
+      "playerId": 40013,
+      "points": 522
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220118,
+      "playerId": 57993,
+      "points": 522
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 348621,
+      "playerId": 34122,
+      "points": 528
     },
     {
       "marketId": 314,
@@ -3028,14 +2992,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220118,
-      "playerId": 57993,
+      "teamPlayerId": 855106,
+      "playerId": 47421,
       "points": 534
     },
     {
       "marketId": 314,
-      "teamPlayerId": 855106,
-      "playerId": 47421,
+      "teamPlayerId": 814001,
+      "playerId": 16897,
       "points": 534
     },
     {
@@ -3046,14 +3010,26 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 664243,
+      "playerId": 37150,
+      "points": 536
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 1214905,
       "playerId": 38935,
-      "points": 536
+      "points": 540
     },
     {
       "marketId": 314,
       "teamPlayerId": 1218812,
       "playerId": 30064,
+      "points": 540
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 686313,
+      "playerId": 48302,
       "points": 540
     },
     {
@@ -3064,20 +3040,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 348621,
-      "playerId": 34122,
-      "points": 540
+      "teamPlayerId": 880309,
+      "playerId": 30511,
+      "points": 542
     },
     {
       "marketId": 314,
       "teamPlayerId": 922586,
       "playerId": 53095,
-      "points": 542
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 814001,
-      "playerId": 16897,
       "points": 542
     },
     {
@@ -3094,9 +3064,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 687340,
-      "playerId": 2591,
-      "points": 552
+      "teamPlayerId": 376072,
+      "playerId": 4247,
+      "points": 554
     },
     {
       "marketId": 314,
@@ -3106,15 +3076,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 788235,
-      "playerId": 42452,
-      "points": 558
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1186134,
-      "playerId": 6309,
-      "points": 560
+      "teamPlayerId": 676034,
+      "playerId": 24471,
+      "points": 562
     },
     {
       "marketId": 314,
@@ -3124,15 +3088,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 940802,
-      "playerId": 37736,
-      "points": 566
+      "teamPlayerId": 687340,
+      "playerId": 2591,
+      "points": 568
     },
     {
       "marketId": 314,
-      "teamPlayerId": 940855,
-      "playerId": 59482,
-      "points": 568
+      "teamPlayerId": 658857,
+      "playerId": 30708,
+      "points": 570
     },
     {
       "marketId": 314,
@@ -3142,21 +3106,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220112,
-      "playerId": 37161,
-      "points": 572
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1203495,
       "playerId": 9988,
       "points": 576
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 871278,
-      "playerId": 38433,
-      "points": 578
     },
     {
       "marketId": 314,
@@ -3172,9 +3124,33 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 879695,
-      "playerId": 32865,
-      "points": 590
+      "teamPlayerId": 873581,
+      "playerId": 29047,
+      "points": 592
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 871278,
+      "playerId": 38433,
+      "points": 594
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 940802,
+      "playerId": 37736,
+      "points": 594
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1219198,
+      "playerId": 4135,
+      "points": 594
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 940855,
+      "playerId": 59482,
+      "points": 596
     },
     {
       "marketId": 314,
@@ -3190,27 +3166,27 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 639691,
-      "playerId": 30176,
-      "points": 608
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 656365,
-      "playerId": 41415,
-      "points": 610
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 33577,
       "playerId": 16836,
       "points": 612
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1210344,
-      "playerId": 47362,
-      "points": 612
+      "teamPlayerId": 805000,
+      "playerId": 29206,
+      "points": 618
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220112,
+      "playerId": 37161,
+      "points": 618
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 879695,
+      "playerId": 32865,
+      "points": 618
     },
     {
       "marketId": 314,
@@ -3220,14 +3196,26 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 805000,
-      "playerId": 29206,
+      "teamPlayerId": 1210344,
+      "playerId": 47362,
+      "points": 624
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1199056,
+      "playerId": 30274,
       "points": 630
     },
     {
       "marketId": 314,
-      "teamPlayerId": 872251,
-      "playerId": 54520,
+      "teamPlayerId": 863421,
+      "playerId": 55469,
+      "points": 630
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1186134,
+      "playerId": 6309,
       "points": 630
     },
     {
@@ -3238,9 +3226,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 828849,
-      "playerId": 20082,
-      "points": 636
+      "teamPlayerId": 818479,
+      "playerId": 34152,
+      "points": 634
     },
     {
       "marketId": 314,
@@ -3250,39 +3238,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 863421,
-      "playerId": 55469,
-      "points": 642
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 898124,
-      "playerId": 58834,
-      "points": 644
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 818479,
-      "playerId": 34152,
-      "points": 646
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 873582,
       "playerId": 23960,
       "points": 646
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 608210,
-      "playerId": 33163,
-      "points": 646
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 606040,
-      "playerId": 20135,
-      "points": 648
     },
     {
       "marketId": 314,
@@ -3292,27 +3250,27 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 872251,
+      "playerId": 54520,
+      "points": 648
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 606040,
+      "playerId": 20135,
+      "points": 648
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 656209,
       "playerId": 18294,
-      "points": 650
+      "points": 654
     },
     {
       "marketId": 314,
       "teamPlayerId": 1118887,
       "playerId": 57916,
       "points": 664
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1218810,
-      "playerId": 32618,
-      "points": 664
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 557349,
-      "playerId": 29335,
-      "points": 666
     },
     {
       "marketId": 314,
@@ -3328,15 +3286,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 871598,
-      "playerId": 26650,
-      "points": 678
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 713773,
-      "playerId": 3827,
-      "points": 680
+      "teamPlayerId": 557349,
+      "playerId": 29335,
+      "points": 684
     },
     {
       "marketId": 314,
@@ -3346,9 +3298,39 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 871598,
+      "playerId": 26650,
+      "points": 690
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 828849,
+      "playerId": 20082,
+      "points": 690
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 898124,
+      "playerId": 58834,
+      "points": 690
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 608210,
+      "playerId": 33163,
+      "points": 692
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 878935,
       "playerId": 20140,
       "points": 694
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 713773,
+      "playerId": 3827,
+      "points": 698
     },
     {
       "marketId": 314,
@@ -3358,14 +3340,32 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 545489,
-      "playerId": 12291,
-      "points": 702
+      "teamPlayerId": 639691,
+      "playerId": 30176,
+      "points": 698
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 788235,
+      "playerId": 42452,
+      "points": 700
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 662908,
+      "playerId": 34097,
+      "points": 700
     },
     {
       "marketId": 314,
       "teamPlayerId": 7854,
       "playerId": 4203,
+      "points": 702
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 545489,
+      "playerId": 12291,
       "points": 702
     },
     {
@@ -3382,15 +3382,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 878078,
-      "playerId": 30002,
+      "teamPlayerId": 656365,
+      "playerId": 41415,
       "points": 712
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 375873,
-      "playerId": 18215,
-      "points": 714
     },
     {
       "marketId": 314,
@@ -3418,15 +3412,21 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1195807,
-      "playerId": 38577,
-      "points": 742
+      "teamPlayerId": 375873,
+      "playerId": 18215,
+      "points": 736
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1218810,
+      "playerId": 32618,
+      "points": 738
     },
     {
       "marketId": 314,
       "teamPlayerId": 1211252,
       "playerId": 24854,
-      "points": 744
+      "points": 750
     },
     {
       "marketId": 314,
@@ -3448,6 +3448,12 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 878078,
+      "playerId": 30002,
+      "points": 754
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 660484,
       "playerId": 29224,
       "points": 756
@@ -3460,21 +3466,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1210960,
-      "playerId": 29643,
-      "points": 760
+      "teamPlayerId": 878414,
+      "playerId": 36399,
+      "points": 772
     },
     {
       "marketId": 314,
       "teamPlayerId": 564825,
       "playerId": 2501,
-      "points": 770
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 878414,
-      "playerId": 36399,
-      "points": 772
+      "points": 782
     },
     {
       "marketId": 314,
@@ -3484,20 +3484,8 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 878424,
-      "playerId": 22356,
-      "points": 786
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1220523,
       "playerId": 34096,
-      "points": 790
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 354858,
-      "playerId": 12678,
       "points": 790
     },
     {
@@ -3514,26 +3502,14 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1210145,
-      "playerId": 42855,
+      "teamPlayerId": 878424,
+      "playerId": 22356,
       "points": 798
     },
     {
       "marketId": 314,
-      "teamPlayerId": 818283,
-      "playerId": 15178,
-      "points": 800
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1210146,
-      "playerId": 30659,
-      "points": 802
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 289751,
-      "playerId": 9409,
+      "teamPlayerId": 1210960,
+      "playerId": 29643,
       "points": 806
     },
     {
@@ -3550,15 +3526,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 874268,
-      "playerId": 34735,
-      "points": 812
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 825774,
-      "playerId": 17840,
-      "points": 814
+      "teamPlayerId": 949313,
+      "playerId": 34102,
+      "points": 816
     },
     {
       "marketId": 314,
@@ -3568,9 +3538,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 949313,
-      "playerId": 34102,
-      "points": 816
+      "teamPlayerId": 1210146,
+      "playerId": 30659,
+      "points": 820
     },
     {
       "marketId": 314,
@@ -3586,15 +3556,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 940805,
-      "playerId": 59891,
-      "points": 828
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 875663,
-      "playerId": 29561,
-      "points": 834
+      "teamPlayerId": 354858,
+      "playerId": 12678,
+      "points": 836
     },
     {
       "marketId": 314,
@@ -3604,33 +3568,39 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 875369,
-      "playerId": 28563,
-      "points": 856
+      "teamPlayerId": 1195807,
+      "playerId": 38577,
+      "points": 852
     },
     {
       "marketId": 314,
-      "teamPlayerId": 648223,
-      "playerId": 15884,
-      "points": 872
+      "teamPlayerId": 825774,
+      "playerId": 17840,
+      "points": 860
     },
     {
       "marketId": 314,
-      "teamPlayerId": 872696,
-      "playerId": 26131,
-      "points": 878
+      "teamPlayerId": 874268,
+      "playerId": 34735,
+      "points": 866
     },
     {
       "marketId": 314,
       "teamPlayerId": 1215257,
       "playerId": 47694,
-      "points": 880
+      "points": 868
     },
     {
       "marketId": 314,
-      "teamPlayerId": 570893,
-      "playerId": 21694,
-      "points": 888
+      "teamPlayerId": 875369,
+      "playerId": 28563,
+      "points": 868
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 289751,
+      "playerId": 9409,
+      "points": 874
     },
     {
       "marketId": 314,
@@ -3640,15 +3610,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 675999,
-      "playerId": 30386,
+      "teamPlayerId": 1210145,
+      "playerId": 42855,
       "points": 900
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 670172,
-      "playerId": 37642,
-      "points": 906
     },
     {
       "marketId": 314,
@@ -3658,15 +3622,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 870282,
-      "playerId": 30166,
-      "points": 908
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 930593,
-      "playerId": 45437,
-      "points": 912
+      "teamPlayerId": 875663,
+      "playerId": 29561,
+      "points": 910
     },
     {
       "marketId": 314,
@@ -3676,15 +3634,27 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 877352,
+      "playerId": 32633,
+      "points": 918
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 869456,
       "playerId": 34131,
       "points": 918
     },
     {
       "marketId": 314,
-      "teamPlayerId": 877352,
-      "playerId": 32633,
-      "points": 918
+      "teamPlayerId": 670172,
+      "playerId": 37642,
+      "points": 924
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 940805,
+      "playerId": 59891,
+      "points": 924
     },
     {
       "marketId": 314,
@@ -3694,14 +3664,20 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 862665,
-      "playerId": 23058,
-      "points": 930
+      "teamPlayerId": 818283,
+      "playerId": 15178,
+      "points": 934
     },
     {
       "marketId": 314,
       "teamPlayerId": 941532,
       "playerId": 14093,
+      "points": 942
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 930593,
+      "playerId": 45437,
       "points": 942
     },
     {
@@ -3712,26 +3688,44 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 655871,
-      "playerId": 15252,
-      "points": 960
+      "teamPlayerId": 675999,
+      "playerId": 30386,
+      "points": 970
     },
     {
       "marketId": 314,
-      "teamPlayerId": 706951,
-      "playerId": 38568,
-      "points": 966
+      "teamPlayerId": 862665,
+      "playerId": 23058,
+      "points": 984
     },
     {
       "marketId": 314,
-      "teamPlayerId": 366907,
-      "playerId": 9997,
-      "points": 978
+      "teamPlayerId": 648223,
+      "playerId": 15884,
+      "points": 986
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 570893,
+      "playerId": 21694,
+      "points": 990
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 872696,
+      "playerId": 26131,
+      "points": 996
     },
     {
       "marketId": 314,
       "teamPlayerId": 368970,
       "playerId": 16224,
+      "points": 1002
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1189248,
+      "playerId": 52580,
       "points": 1002
     },
     {
@@ -3748,6 +3742,12 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 655871,
+      "playerId": 15252,
+      "points": 1006
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 893644,
       "playerId": 25280,
       "points": 1014
@@ -3760,15 +3760,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1189248,
-      "playerId": 52580,
-      "points": 1022
+      "teamPlayerId": 366907,
+      "playerId": 9997,
+      "points": 1032
     },
     {
       "marketId": 314,
-      "teamPlayerId": 60077,
-      "playerId": 10092,
-      "points": 1032
+      "teamPlayerId": 870282,
+      "playerId": 30166,
+      "points": 1036
     },
     {
       "marketId": 314,
@@ -3778,21 +3778,15 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 855402,
-      "playerId": 44539,
-      "points": 1038
+      "teamPlayerId": 706951,
+      "playerId": 38568,
+      "points": 1044
     },
     {
       "marketId": 314,
       "teamPlayerId": 822928,
       "playerId": 29316,
       "points": 1050
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 880550,
-      "playerId": 10618,
-      "points": 1052
     },
     {
       "marketId": 314,
@@ -3808,14 +3802,20 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 874720,
-      "playerId": 34121,
-      "points": 1080
+      "teamPlayerId": 60077,
+      "playerId": 10092,
+      "points": 1062
     },
     {
       "marketId": 314,
-      "teamPlayerId": 833459,
-      "playerId": 14087,
+      "teamPlayerId": 855402,
+      "playerId": 44539,
+      "points": 1068
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 874720,
+      "playerId": 34121,
       "points": 1080
     },
     {
@@ -3832,21 +3832,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 252042,
-      "playerId": 12490,
-      "points": 1096
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 1203203,
-      "playerId": 50521,
-      "points": 1100
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 826606,
-      "playerId": 32672,
-      "points": 1106
+      "teamPlayerId": 880550,
+      "playerId": 10618,
+      "points": 1098
     },
     {
       "marketId": 314,
@@ -3862,9 +3850,21 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 864624,
-      "playerId": 30067,
-      "points": 1174
+      "teamPlayerId": 826606,
+      "playerId": 32672,
+      "points": 1152
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 833459,
+      "playerId": 14087,
+      "points": 1158
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 252042,
+      "playerId": 12490,
+      "points": 1182
     },
     {
       "marketId": 314,
@@ -3874,33 +3874,9 @@
     },
     {
       "marketId": 314,
-      "teamPlayerId": 657492,
-      "playerId": 15156,
-      "points": 1210
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 663023,
-      "playerId": 34744,
-      "points": 1232
-    },
-    {
-      "marketId": 314,
       "teamPlayerId": 1210904,
       "playerId": 32958,
       "points": 1244
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 305417,
-      "playerId": 25934,
-      "points": 1248
-    },
-    {
-      "marketId": 314,
-      "teamPlayerId": 377011,
-      "playerId": 2737,
-      "points": 1264
     },
     {
       "marketId": 314,
@@ -3910,15 +3886,27 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 663023,
+      "playerId": 34744,
+      "points": 1286
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1203203,
+      "playerId": 50521,
+      "points": 1290
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 1184662,
       "playerId": 47329,
       "points": 1296
     },
     {
       "marketId": 314,
-      "teamPlayerId": 1220122,
-      "playerId": 37248,
-      "points": 1304
+      "teamPlayerId": 305417,
+      "playerId": 25934,
+      "points": 1302
     },
     {
       "marketId": 314,
@@ -3928,9 +3916,33 @@
     },
     {
       "marketId": 314,
+      "teamPlayerId": 377011,
+      "playerId": 2737,
+      "points": 1310
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 1220122,
+      "playerId": 37248,
+      "points": 1332
+    },
+    {
+      "marketId": 314,
       "teamPlayerId": 854584,
       "playerId": 42394,
       "points": 1356
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 864624,
+      "playerId": 30067,
+      "points": 1368
+    },
+    {
+      "marketId": 314,
+      "teamPlayerId": 657492,
+      "playerId": 15156,
+      "points": 1372
     },
     {
       "marketId": 314,
@@ -3948,7 +3960,7 @@
       "marketId": 314,
       "teamPlayerId": 875455,
       "playerId": 39581,
-      "points": 1488
+      "points": 1542
     },
     {
       "marketId": 314,
