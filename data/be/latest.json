@@ -2,7 +2,7 @@
   "competition": "be",
   "marketId": 315,
   "name": "TopCoach BE (Pro League)",
-  "fetchedAt": "2026-12-31T13:58:07.888030+00:00",
+  "fetchedAt": "2026-12-31T20:50:35.903663+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 315,
@@ -3757,7 +3757,44 @@
       "points": 1488
     }
   ],
-  "transferFeed": [],
+  "transferFeed": [
+    {
+      "mutationType": 2,
+      "playerPosition": 4,
+      "playerName": "O. Kricfalusi",
+      "price": 3000000,
+      "teamId": 625,
+      "teamName": "Union",
+      "dateCreated": "2026-12-31T16:19:00.8392667+00:00"
+    },
+    {
+      "mutationType": 2,
+      "playerPosition": 8,
+      "playerName": "A. Philips",
+      "price": 750000,
+      "teamId": 563,
+      "teamName": "Kortrijk",
+      "dateCreated": "2026-12-31T16:19:35.6677201+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 2,
+      "playerName": "O. Kricfalusi",
+      "price": 3000000,
+      "teamId": 625,
+      "teamName": "Union",
+      "dateCreated": "2026-12-31T16:23:06.6133489+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 4,
+      "playerName": "A. Philips",
+      "price": 750000,
+      "teamId": 563,
+      "teamName": "Kortrijk",
+      "dateCreated": "2026-12-31T16:24:38.4166022+00:00"
+    }
+  ],
   "standings": null,
   "currentMarketRoundId": 7390,
   "marketRoundMatches": [

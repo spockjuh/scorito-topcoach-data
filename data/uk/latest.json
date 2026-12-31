@@ -2,7 +2,7 @@
   "competition": "uk",
   "marketId": 314,
   "name": "TopCoach UK (Premier League)",
-  "fetchedAt": "2026-12-31T13:57:51.637102+00:00",
+  "fetchedAt": "2026-12-31T20:50:18.517874+00:00",
   "status": "active",
   "marketStructure": {
     "Id": 314,
@@ -3975,7 +3975,44 @@
       "points": 1770
     }
   ],
-  "transferFeed": [],
+  "transferFeed": [
+    {
+      "mutationType": 2,
+      "playerPosition": 2,
+      "playerName": "M. De Cuyper",
+      "price": 5000000,
+      "teamId": 630,
+      "teamName": "Brighton and Hove Albion",
+      "dateCreated": "2026-12-31T16:17:43.882883+00:00"
+    },
+    {
+      "mutationType": 2,
+      "playerPosition": 4,
+      "playerName": "M. Nunes",
+      "price": 2500000,
+      "teamId": 295,
+      "teamName": "Manchester City",
+      "dateCreated": "2026-12-31T16:18:13.8351861+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 4,
+      "playerName": "M. De Cuyper",
+      "price": 3500000,
+      "teamId": 630,
+      "teamName": "Brighton and Hove Albion",
+      "dateCreated": "2026-12-31T16:21:03.1251404+00:00"
+    },
+    {
+      "mutationType": 1,
+      "playerPosition": 2,
+      "playerName": "M. Nunes",
+      "price": 2500000,
+      "teamId": 295,
+      "teamName": "Manchester City",
+      "dateCreated": "2026-12-31T16:21:48.2737921+00:00"
+    }
+  ],
   "standings": null,
   "currentMarketRoundId": 7541,
   "marketRoundMatches": [
